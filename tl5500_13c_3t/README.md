@@ -16,12 +16,16 @@ The starting point is the reference design in the datasheet: TI SLAS093C, Fig. 2
 | Tuning range | 30–33 MHz, set by the C1 trimmer; design centre 31.5 MHz |
 | Supply | +5 V ± 5 % only, about 22 mA (TL5500 I_DD 19–24 mA), fed through the output coax (L3) |
 | Input / output | 50 Ω coil port with low input impedance for preamp decoupling (TI: Γin 0.94, phase ≈ 180°); 50 Ω output |
-| Files | `kicad/tl5500_13c_3t.kicad_{pro,sch}` (1 A4 page), `BOM.csv`, `expected_pins.py`, `kicad/gen_schematic.py` |
+| Files | `kicad/tl5500_13c_3t.kicad_{pro,sch}` (1 A4 page), `BOM.csv`, `expected_pins.py`, `kicad/gen_schematic.py`, `figures/tl5500_preamp.{sch,svg,png}` |
 | Libraries | `../lib/mri_preamp.kicad_sym`, `../lib/mri_preamp.pretty` (through the project's `sym-lib-table` / `fp-lib-table`) |
 
 ## Circuit
 
 The circuit follows TI Fig. 29, and TI's reference designators are kept so that the datasheet's BOM and layout stay comparable.
+
+![TL5500 preamp signal path](figures/tl5500_preamp.svg)
+
+*Source: `figures/tl5500_preamp.sch`, rendered with the `schematic` skill. It is a hand-drawn summary; `kicad/tl5500_13c_3t.kicad_sch` is the reference.*
 
 | Block | Parts | Notes |
 |---|---|---|

@@ -65,14 +65,15 @@ class Drawing:
         for i, half in enumerate((12, 8, 4)):
             self.wire([(x - half, y + i * 5), (x + half, y + i * 5)])
 
-    def _labels(self, p1, p2, ref, val, side):
+    def _labels(self, p1, p2, ref, val, side, off=0):
+        """off: extra clearance for symbols wider than a resistor."""
         (x1, y1), (x2, y2) = p1, p2
         cx, cy = (x1 + x2) / 2, (y1 + y2) / 2
         if y1 == y2:
-            yy = cy + 27 if side == "below" else cy - 17
+            yy = cy + 27 + off if side == "below" else cy - 17 - off
             self.text(cx, yy, f"{ref}  {val}".strip(), 12)
         else:
-            dx, anchor = (-20, "end") if side == "left" else (20, "start")
+            dx, anchor = (-20 - off, "end") if side == "left" else (20 + off, "start")
             self.text(cx + dx, cy - 2, ref, 12, anchor=anchor)
             self.text(cx + dx, cy + 13, val, 12, anchor=anchor)
 
@@ -100,19 +101,66 @@ class Drawing:
                         f'fill="{f}" stroke="{INK}" stroke-width="1.6"/>')
         self._labels(p1, p2, ref, val, side)
 
-    def cap(self, p1, p2, ref="", val="", side="right"):
+    def cap(self, p1, p2, ref="", val="", side="right", var=False):
         cx, cy, horiz = self._two_pin(p1, p2, 4)
         for d in (-4, 4):
             a, b = ((cx + d, cy - 13), (cx + d, cy + 13)) if horiz else \
                    ((cx - 13, cy + d), (cx + 13, cy + d))
             self.wire([a, b], width=2.4)
-        self._labels(p1, p2, ref, val, side)
+        if var:  # trimmer: arrow through the plates
+            x0, y0, x1, y1 = cx - 14, cy + 14, cx + 14, cy - 14
+            self.wire([(x0, y0), (x1, y1)], width=1.3)
+            self.out.append(f'<path d="M{x1},{y1} l-8,2 l6,6 Z" fill="{INK}"/>')
+        self._labels(p1, p2, ref, val, side, off=6 if var else 0)
 
-    def ind(self, x, y, n=4):
-        """Vertical inductor: n bumps of 32 px going down from (x, y)."""
-        bumps = " ".join("a16,16 0 0 1 0,32" for _ in range(n))
+    def ind(self, x, y, n=4, ref="", val="", dir="down", side="right"):
+        """Inductor: n bumps of 32 px going down (bumps to the right) or right
+        (bumps upward) from (x, y)."""
+        step = "0,32" if dir == "down" else "32,0"
+        bumps = " ".join(f"a16,16 0 0 1 {step}" for _ in range(n))
         self.out.append(f'<path d="M{x},{y} {bumps}" fill="none" stroke="#3f8a5a" '
                         f'stroke-width="2.2"/>')
+        end = (x, y + 32 * n) if dir == "down" else (x + 32 * n, y)
+        if dir == "down" and side == "right":
+            self._labels((x, y), end, ref, val, side, off=10)
+        else:
+            self._labels((x, y), end, ref, val, side, off=8 if dir == "right" else 0)
+
+    def diode(self, p1, p2, ref="", val="", side="right", anti=False):
+        """Diode conducting from p1 to p2, or with anti=True an anti-parallel
+        pair (clamp). The symbol takes the middle 48 px of the segment."""
+        cx, cy, horiz = self._two_pin(p1, p2, 24)
+        (x1, y1), (x2, y2) = p1, p2
+        ang = (0 if x2 > x1 else 180) if horiz else (90 if y2 > y1 else -90)
+        g = []
+
+        def ln(*pts):
+            g.append('<path d="M' + " L".join(f"{a},{b}" for a, b in pts) +
+                     f'" fill="none" stroke="{INK}" stroke-width="1.6"/>')
+
+        def tri(xa, xb, yc):  # triangle base at xa, tip at xb, bar at xb
+            g.append(f'<path d="M{xa},{yc - 7} L{xa},{yc + 7} L{xb},{yc} Z" '
+                     f'fill="{INK}"/>')
+            g.append(f'<path d="M{xb},{yc - 7} L{xb},{yc + 7}" stroke="{INK}" '
+                     f'stroke-width="2"/>')
+        if anti:
+            ln((-24, 0), (-14, 0)); ln((14, 0), (24, 0))
+            ln((-14, -11), (-14, 11)); ln((14, -11), (14, 11))
+            ln((-14, -11), (-7, -11)); ln((7, -11), (14, -11)); tri(-7, 7, -11)
+            ln((-14, 11), (-7, 11)); ln((7, 11), (14, 11)); tri(7, -7, 11)
+        else:
+            ln((-24, 0), (-7, 0)); ln((7, 0), (24, 0)); tri(-7, 7, 0)
+        self.out.append(f'<g transform="translate({cx},{cy}) rotate({ang})">'
+                        + "".join(g) + "</g>")
+        self._labels(p1, p2, ref, val, side, off=6 if anti else 0)
+
+    def ic(self, x, y, w, h, name, sub=""):
+        """IC box, top-left (x, y). Put pin names inside with text color=pin."""
+        self.out.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="4" '
+                        f'fill="#fbefe0" stroke="#b87a2e" stroke-width="1.8"/>')
+        self.text(x + w / 2, y + h / 2 - (4 if sub else -4), name, 14, "bold")
+        if sub:
+            self.text(x + w / 2, y + h / 2 + 13, sub, 11, fill=COLORS["grey"])
 
     def opamp(self, x, y, name, inv="", non="", out="", shdn="", en="", plus="bottom"):
         """Left edge at x, centre y. Inputs at y-25 and y+25, output at (x+100, y)."""
@@ -195,10 +243,19 @@ def parse(path):
                     getattr(d, cmd)(*pt(a))
             elif cmd == "term":
                 d.term(*pt(args[0]), *args[1:3], **kw)
-            elif cmd in ("res", "cap"):
-                getattr(d, cmd)(pt(args[0]), pt(args[1]), *args[2:4], **kw)
+            elif cmd == "res":
+                d.res(pt(args[0]), pt(args[1]), *args[2:4], **kw)
+            elif cmd == "cap":
+                kw["var"] = kw.get("var") == "1"
+                d.cap(pt(args[0]), pt(args[1]), *args[2:4], **kw)
+            elif cmd == "diode":
+                kw["anti"] = kw.get("anti") == "1"
+                d.diode(pt(args[0]), pt(args[1]), *args[2:4], **kw)
             elif cmd == "ind":
-                d.ind(*pt(args[0]), n=int(kw.get("n", 4)))
+                kw["n"] = int(kw.get("n", 4))
+                d.ind(*pt(args[0]), **dict(zip(("ref", "val"), args[1:3])), **kw)
+            elif cmd == "ic":
+                d.ic(*pt(args[0]), *pt(args[1]), *args[2:4])
             elif cmd == "opamp":
                 d.opamp(*pt(args[0]), args[1], **kw)
             elif cmd == "buffer":

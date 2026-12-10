@@ -16,6 +16,7 @@ This repo collects low-noise preamplifier designs for MRI receive coils. Each de
   kicad/               <design>.kicad_pro / .kicad_sch (/ .kicad_pcb), sym-lib-table, fp-lib-table
   sim/                 KiCad/ngspice or RF simulations, one folder each with a README of results
   characterization/    bench data (VNA, noise figure, magnet tests), one dated folder per session
+  figures/             explanatory schematic figures: .sch source + rendered .svg/.png (schematic skill)
 lib/
   mri_preamp.kicad_sym shared symbols: one symbol = one orderable part, with sourcing fields
   mri_preamp.pretty/   footprints drawn from datasheet land patterns (when KiCad has none)

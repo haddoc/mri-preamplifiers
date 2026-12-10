@@ -13,7 +13,7 @@ python3 .claude/skills/schematic/render.py tl5500_13c_3t/figures/<name>.sch
 
 There is no auto-layout or netlist. You place every part and wire, which is what keeps the result readable. These are explanatory figures for the docs, not a KiCad schematic.
 
-No figures exist in this repo yet; the command reference below is complete. For RF matching networks you will need a horizontal inductor: add it to `render.py` (see the end of this file).
+Example: `tl5500_13c_3t/figures/tl5500_preamp.sch` (an RF chain with L networks, clamps and an IC box).
 
 ## Workflow
 
@@ -42,16 +42,18 @@ One command per line. `#` starts a comment. Points are `x,y` with no space. Quot
 | `gnd x,y …` | Ground symbol(s), hanging below the point |
 | `term x,y "Label" "sub" side=left` | Open-circle terminal with a bold label and a grey second line. `side` is `left` (default), `right`, `above` or `below`. The circle's radius is 5, so end wires 5 px short of it |
 | `res x,y x,y REF "value"` | Resistor, centred on the segment between the two points; the rest of the segment is drawn as wire. `side=left/right` (vertical) or `side=below` (horizontal) moves the label. `fill=grey` for a ferrite |
-| `cap x,y x,y REF "value"` | Capacitor, same rules as `res` |
-| `ind x,y n=4` | Vertical inductor: `n` bumps of 32 px going down from the point. Wire to its top and to `y + 32·n` |
+| `cap x,y x,y REF "value"` | Capacitor, same rules as `res`. `var=1` draws a trimmer arrow through it |
+| `ind x,y REF "value" n=4 dir=down` | Inductor: `n` bumps of 32 px from the point, going down (bumps to the right) or with `dir=right` going right (bumps upward). Wire to both ends: `y + 32·n` or `x + 32·n`. REF and value are optional; `side=left` moves the label of a vertical one |
+| `diode x,y x,y REF "value"` | Diode in the middle 48 px of the segment, conducting from the first point to the second. `anti=1` draws an anti-parallel pair (clamp or ESD). Labels as for `res` |
+| `ic x,y w,h "name" "sub"` | IC box, top-left at `x,y`, name and grey sub-line at its centre. Write pin names inside it with `text … color=pin`, about 6 px in from the edge |
 | `opamp x,y "name" inv=2 non=3 out=1` | Op-amp triangle: left edge at `x`, centre `y`. Inputs at `(x, y−25)` and `(x, y+25)`, output at `(x+100, y)`. IN− is the top input unless `plus=top`. `inv`/`non`/`out` are pin numbers. `shdn=5` adds a shutdown stub on the lower edge, labelled SHDN; `en=5` does the same labelled EN |
 | `buffer x,y "name"` | Logic buffer triangle: left edge at `x`, output at `(x+56, y)` |
 | `region x,y w,h "label"` | Dashed box around a group, label inside its bottom edge |
-| `text x,y "…"` | Free text. `anchor=start/middle/end`, `color=black/grey/blue/green/red`, `size=11.5`, `weight=bold` |
+| `text x,y "…"` | Free text. `anchor=start/middle/end`, `color=black/grey/pin/blue/green/red`, `size=11.5`, `weight=bold` |
 
 Conventions: blue text for node names, voltages and equations; green for the coil or load; red for shutdown; grey pin numbers come from `opamp`. Horizontal part labels sit 17 px above the part and vertical ones 20 px to the side, so keep that space clear.
 
-If a circuit needs a symbol that isn't here (diode, MOSFET, horizontal inductor), add a method to `Drawing` in `render.py` and a branch in `parse`, then document it in the table above.
+If a circuit needs a symbol that isn't here (MOSFET, transformer), add a method to `Drawing` in `render.py` and a branch in `parse`, then document it in the table above.
 
 ## Tooling
 

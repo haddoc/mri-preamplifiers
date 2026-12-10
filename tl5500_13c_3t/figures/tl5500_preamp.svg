@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="630" viewBox="0 0 1420 630"
+     font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="1420" height="630" fill="#fbfaf7"/>
+<text x="20" y="36" font-size="21" font-weight="bold" fill="#1a1a1a">TL5500 preamp for ¹³C at 3 T (30–33 MHz), +5 V build</text>
+<text x="20" y="56" font-size="12.5" fill="#666">Signal path of kicad/tl5500_13c_3t.kicad_sch, with TI&#x27;s reference designators</text>
+<g transform="translate(0,70)">
+<circle cx="95.0" cy="200.0" r="5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<text x="85.0" y="196.0" font-size="12" font-weight="bold" text-anchor="end" fill="#222">Coil</text>
+<text x="85.0" y="211.0" font-size="11" font-weight="normal" text-anchor="end" fill="#555">JP1 pin 3</text>
+<path d="M100.0,200.0 L180.0,200.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<circle cx="140.0" cy="200.0" r="3.6" fill="#222"/>
+<path d="M140.0,200.0 L140.0,226.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M140.0,274.0 L140.0,300.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<g transform="translate(140.0,250.0) rotate(90)"><path d="M-24,0 L-14,0" fill="none" stroke="#222" stroke-width="1.6"/><path d="M14,0 L24,0" fill="none" stroke="#222" stroke-width="1.6"/><path d="M-14,-11 L-14,11" fill="none" stroke="#222" stroke-width="1.6"/><path d="M14,-11 L14,11" fill="none" stroke="#222" stroke-width="1.6"/><path d="M-14,-11 L-7,-11" fill="none" stroke="#222" stroke-width="1.6"/><path d="M7,-11 L14,-11" fill="none" stroke="#222" stroke-width="1.6"/><path d="M-7,-18 L-7,-4 L7,-11 Z" fill="#222"/><path d="M7,-18 L7,-4" stroke="#222" stroke-width="2"/><path d="M-14,11 L-7,11" fill="none" stroke="#222" stroke-width="1.6"/><path d="M7,11 L14,11" fill="none" stroke="#222" stroke-width="1.6"/><path d="M7,4 L7,18 L-7,11 Z" fill="#222"/><path d="M-7,4 L-7,18" stroke="#222" stroke-width="2"/></g>
+<text x="114.0" y="248.0" font-size="12" font-weight="normal" text-anchor="end" fill="#222">D1</text>
+<text x="114.0" y="263.0" font-size="12" font-weight="normal" text-anchor="end" fill="#222">ESD</text>
+<path d="M128.0,300.0 L152.0,300.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M132.0,305.0 L148.0,305.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M136.0,310.0 L144.0,310.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M180.0,200.0 L216.0,200.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M224.0,200.0 L260.0,200.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M216.0,187.0 L216.0,213.0" fill="none" stroke="#222" stroke-width="2.4"/>
+<path d="M224.0,187.0 L224.0,213.0" fill="none" stroke="#222" stroke-width="2.4"/>
+<text x="220.0" y="183.0" font-size="12" font-weight="normal" text-anchor="middle" fill="#222">C17  820 pF</text>
+<path d="M260.0,200.0 L280.0,200.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M280.0,200.0 a16,16 0 0 1 32,0 a16,16 0 0 1 32,0 a16,16 0 0 1 32,0" fill="none" stroke="#3f8a5a" stroke-width="2.2"/>
+<text x="328.0" y="175.0" font-size="12" font-weight="normal" text-anchor="middle" fill="#222">L1  307 nH</text>
+<path d="M376.0,200.0 L640.0,200.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<circle cx="430.0" cy="200.0" r="3.6" fill="#222"/>
+<circle cx="520.0" cy="200.0" r="3.6" fill="#222"/>
+<circle cx="620.0" cy="200.0" r="3.6" fill="#222"/>
+<text x="480.0" y="190.0" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#2a5db0">MATCH</text>
+<path d="M430.0,200.0 L430.0,246.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M430.0,254.0 L430.0,300.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M417.0,246.0 L443.0,246.0" fill="none" stroke="#222" stroke-width="2.4"/>
+<path d="M417.0,254.0 L443.0,254.0" fill="none" stroke="#222" stroke-width="2.4"/>
+<text x="450.0" y="248.0" font-size="12" font-weight="normal" text-anchor="start" fill="#222">C20</text>
+<text x="450.0" y="263.0" font-size="12" font-weight="normal" text-anchor="start" fill="#222">22 pF</text>
+<path d="M520.0,200.0 L520.0,246.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M520.0,254.0 L520.0,300.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M507.0,246.0 L533.0,246.0" fill="none" stroke="#222" stroke-width="2.4"/>
+<path d="M507.0,254.0 L533.0,254.0" fill="none" stroke="#222" stroke-width="2.4"/>
+<path d="M506.0,264.0 L534.0,236.0" fill="none" stroke="#222" stroke-width="1.3"/>
+<path d="M534.0,236.0 l-8,2 l6,6 Z" fill="#222"/>
+<text x="546.0" y="248.0" font-size="12" font-weight="normal" text-anchor="start" fill="#222">C1</text>
+<text x="546.0" y="263.0" font-size="12" font-weight="normal" text-anchor="start" fill="#222">8–40 pF</text>
+<path d="M620.0,200.0 L620.0,226.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M620.0,274.0 L620.0,300.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<g transform="translate(620.0,250.0) rotate(90)"><path d="M-24,0 L-14,0" fill="none" stroke="#222" stroke-width="1.6"/><path d="M14,0 L24,0" fill="none" stroke="#222" stroke-width="1.6"/><path d="M-14,-11 L-14,11" fill="none" stroke="#222" stroke-width="1.6"/><path d="M14,-11 L14,11" fill="none" stroke="#222" stroke-width="1.6"/><path d="M-14,-11 L-7,-11" fill="none" stroke="#222" stroke-width="1.6"/><path d="M7,-11 L14,-11" fill="none" stroke="#222" stroke-width="1.6"/><path d="M-7,-18 L-7,-4 L7,-11 Z" fill="#222"/><path d="M7,-18 L7,-4" stroke="#222" stroke-width="2"/><path d="M-14,11 L-7,11" fill="none" stroke="#222" stroke-width="1.6"/><path d="M7,11 L14,11" fill="none" stroke="#222" stroke-width="1.6"/><path d="M7,4 L7,18 L-7,11 Z" fill="#222"/><path d="M-7,4 L-7,18" stroke="#222" stroke-width="2"/></g>
+<text x="646.0" y="248.0" font-size="12" font-weight="normal" text-anchor="start" fill="#222">D3</text>
+<text x="646.0" y="263.0" font-size="12" font-weight="normal" text-anchor="start" fill="#222">BAS70-04</text>
+<path d="M418.0,300.0 L442.0,300.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M422.0,305.0 L438.0,305.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M426.0,310.0 L434.0,310.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M508.0,300.0 L532.0,300.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M512.0,305.0 L528.0,305.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M516.0,310.0 L524.0,310.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M608.0,300.0 L632.0,300.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M612.0,305.0 L628.0,305.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M616.0,310.0 L624.0,310.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M640.0,200.0 L676.0,200.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M684.0,200.0 L720.0,200.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M676.0,187.0 L676.0,213.0" fill="none" stroke="#222" stroke-width="2.4"/>
+<path d="M684.0,187.0 L684.0,213.0" fill="none" stroke="#222" stroke-width="2.4"/>
+<text x="680.0" y="183.0" font-size="12" font-weight="normal" text-anchor="middle" fill="#222">C7  470 pF</text>
+<path d="M720.0,200.0 L740.0,200.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<rect x="740.0" y="120.0" width="190.0" height="200.0" rx="4" fill="#fbefe0" stroke="#b87a2e" stroke-width="1.8"/>
+<text x="835.0" y="216.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">TL5500</text>
+<text x="835.0" y="233.0" font-size="11" font-weight="normal" text-anchor="middle" fill="#555">U2 · 28 dB, NF ≤ 0.5 dB</text>
+<text x="746.0" y="196.0" font-size="11.5" font-weight="normal" text-anchor="start" fill="#777">3  LNA_IN</text>
+<text x="924.0" y="196.0" font-size="11.5" font-weight="normal" text-anchor="end" fill="#777">LNA_OUT  13</text>
+<text x="835.0" y="136.0" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#777">EN 20 · VDD 6, 11, 15, 19</text>
+<path d="M835.0,120.0 L835.0,80.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="835.0" y="72.0" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#2a5db0">VDD</text>
+<text x="822.0" y="100.0" font-size="11.5" font-weight="normal" text-anchor="end" fill="#555">1 nF per pin, 220 nF bulk</text>
+<text x="770.0" y="312.0" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#777">REXT 17</text>
+<path d="M770.0,320.0 L770.0,340.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M770.0,340.0 L770.0,352.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M770.0,408.0 L770.0,420.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<rect x="761.0" y="352.0" width="18" height="56" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<text x="750.0" y="378.0" font-size="12" font-weight="normal" text-anchor="end" fill="#222">R1 + R6</text>
+<text x="750.0" y="393.0" font-size="12" font-weight="normal" text-anchor="end" fill="#222">155 Ω</text>
+<path d="M758.0,420.0 L782.0,420.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M762.0,425.0 L778.0,425.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M766.0,430.0 L774.0,430.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="845.0" y="312.0" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#777">DECAP 1, 8</text>
+<path d="M845.0,320.0 L845.0,366.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M845.0,374.0 L845.0,420.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M832.0,366.0 L858.0,366.0" fill="none" stroke="#222" stroke-width="2.4"/>
+<path d="M832.0,374.0 L858.0,374.0" fill="none" stroke="#222" stroke-width="2.4"/>
+<text x="865.0" y="368.0" font-size="12" font-weight="normal" text-anchor="start" fill="#222">C2, C3</text>
+<text x="865.0" y="383.0" font-size="12" font-weight="normal" text-anchor="start" fill="#222">100 pF</text>
+<path d="M833.0,420.0 L857.0,420.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M837.0,425.0 L853.0,425.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M841.0,430.0 L849.0,430.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="910.0" y="312.0" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#777">BG 16</text>
+<path d="M910.0,320.0 L910.0,340.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M898.0,340.0 L922.0,340.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M902.0,345.0 L918.0,345.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M906.0,350.0 L914.0,350.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M930.0,200.0 L990.0,200.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<circle cx="970.0" cy="200.0" r="3.6" fill="#222"/>
+<path d="M970.0,200.0 L970.0,176.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M970.0,80.0 a16,16 0 0 1 0,32 a16,16 0 0 1 0,32 a16,16 0 0 1 0,32" fill="none" stroke="#3f8a5a" stroke-width="2.2"/>
+<text x="1000.0" y="126.0" font-size="12" font-weight="normal" text-anchor="start" fill="#222">L5</text>
+<text x="1000.0" y="141.0" font-size="12" font-weight="normal" text-anchor="start" fill="#222">680 nH</text>
+<path d="M970.0,80.0 L970.0,60.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="970.0" y="52.0" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#2a5db0">VDD</text>
+<path d="M990.0,200.0 L1026.0,200.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M1034.0,200.0 L1070.0,200.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M1026.0,187.0 L1026.0,213.0" fill="none" stroke="#222" stroke-width="2.4"/>
+<path d="M1034.0,187.0 L1034.0,213.0" fill="none" stroke="#222" stroke-width="2.4"/>
+<text x="1030.0" y="183.0" font-size="12" font-weight="normal" text-anchor="middle" fill="#222">C9  39 pF</text>
+<path d="M1070.0,200.0 L1082.0,200.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M1138.0,200.0 L1150.0,200.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<rect x="1082.0" y="191.0" width="56" height="18" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<text x="1110.0" y="183.0" font-size="12" font-weight="normal" text-anchor="middle" fill="#222">R3  22 Ω</text>
+<path d="M1150.0,200.0 L1275.0,200.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<circle cx="1180.0" cy="200.0" r="3.6" fill="#222"/>
+<circle cx="1230.0" cy="200.0" r="3.6" fill="#222"/>
+<path d="M1180.0,200.0 L1180.0,176.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M1180.0,80.0 a16,16 0 0 1 0,32 a16,16 0 0 1 0,32 a16,16 0 0 1 0,32" fill="none" stroke="#3f8a5a" stroke-width="2.2"/>
+<text x="1210.0" y="126.0" font-size="12" font-weight="normal" text-anchor="start" fill="#222">L3</text>
+<text x="1210.0" y="141.0" font-size="12" font-weight="normal" text-anchor="start" fill="#222">3.3 µH</text>
+<path d="M1180.0,80.0 L1180.0,60.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="1180.0" y="52.0" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#2a5db0">VDD</text>
+<path d="M1230.0,200.0 L1230.0,236.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M1230.0,244.0 L1230.0,280.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M1217.0,236.0 L1243.0,236.0" fill="none" stroke="#222" stroke-width="2.4"/>
+<path d="M1217.0,244.0 L1243.0,244.0" fill="none" stroke="#222" stroke-width="2.4"/>
+<text x="1250.0" y="238.0" font-size="12" font-weight="normal" text-anchor="start" fill="#222">C8</text>
+<text x="1250.0" y="253.0" font-size="12" font-weight="normal" text-anchor="start" fill="#222">1 nF</text>
+<path d="M1230.0,280.0 L1230.0,301.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M1230.0,349.0 L1230.0,370.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<g transform="translate(1230.0,325.0) rotate(90)"><path d="M-24,0 L-14,0" fill="none" stroke="#222" stroke-width="1.6"/><path d="M14,0 L24,0" fill="none" stroke="#222" stroke-width="1.6"/><path d="M-14,-11 L-14,11" fill="none" stroke="#222" stroke-width="1.6"/><path d="M14,-11 L14,11" fill="none" stroke="#222" stroke-width="1.6"/><path d="M-14,-11 L-7,-11" fill="none" stroke="#222" stroke-width="1.6"/><path d="M7,-11 L14,-11" fill="none" stroke="#222" stroke-width="1.6"/><path d="M-7,-18 L-7,-4 L7,-11 Z" fill="#222"/><path d="M7,-18 L7,-4" stroke="#222" stroke-width="2"/><path d="M-14,11 L-7,11" fill="none" stroke="#222" stroke-width="1.6"/><path d="M7,11 L14,11" fill="none" stroke="#222" stroke-width="1.6"/><path d="M7,4 L7,18 L-7,11 Z" fill="#222"/><path d="M-7,4 L-7,18" stroke="#222" stroke-width="2"/></g>
+<text x="1256.0" y="323.0" font-size="12" font-weight="normal" text-anchor="start" fill="#222">D2</text>
+<text x="1256.0" y="338.0" font-size="12" font-weight="normal" text-anchor="start" fill="#222">ESD</text>
+<path d="M1218.0,370.0 L1242.0,370.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M1222.0,375.0 L1238.0,375.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<path d="M1226.0,380.0 L1234.0,380.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<circle cx="1280.0" cy="200.0" r="5" fill="#fff" stroke="#222" stroke-width="1.6"/>
+<text x="1292.0" y="196.0" font-size="12" font-weight="bold" text-anchor="start" fill="#222">RF_OUT</text>
+<text x="1292.0" y="211.0" font-size="11" font-weight="normal" text-anchor="start" fill="#555">JP2 pin 3 · +5 V in</text>
+</g>
+<text x="20" y="578" font-size="12.5" fill="#333">Values are a first cut for 31.5 MHz, not yet simulated or measured. C1 tunes the input match over 30–33 MHz; L5 and C5 trim the output.</text>
+<text x="20" y="596" font-size="12.5" fill="#333">Not drawn: C5 10 pF across C9 and PIN diodes D4/D5 on MATCH (both DNP). D1 and D2 are TPD2E001 arrays: D1&#x27;s VCC on VDD, D2&#x27;s on C14 220 nF.</text>
+<text x="20" y="614" font-size="12.5" fill="#333">+5 V (about 22 mA) comes in on the output coax through L3, so a bench test needs a bias tee.</text>
+</svg>

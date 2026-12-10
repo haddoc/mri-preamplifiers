@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "mri_preamp")(type "KiCad")(uri "${KIPRJMOD}/../../lib/mri_preamp.pretty")(options "")(descr "Repo footprints drawn from datasheet land patterns"))
+)

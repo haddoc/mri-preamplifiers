@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.digikey.com)",
+      "WebFetch(domain:www.ti.com)"
+    ]
+  }
+}

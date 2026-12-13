@@ -1,7 +1,8 @@
 """Expected connections for check_design.py. Pin numbers from the datasheets:
 TL5500 SLAS093C p.4 (Pin Functions, RGP QFN-20; exposed pad = footprint pad 21, to GND per p.13),
 TPD2E001 SLLS684I (Pin Functions, DRS column; exposed pad = footprint pad 7),
-BAS70-04 SOT-23 (pin 1 anode, 2 cathode, 3 common), Device:C/L/R pin 1/2."""
+BAS70-04 SOT-23 (pin 1 anode, 2 cathode, 3 common), Device:C/L/R pin 1/2,
+TPS715A01 SBVS047I p.2 (Table 4-1, VSON ADJ. column; exposed pad = footprint pad 9)."""
 
 GND_PINS_U2 = ["2", "4", "5", "7", "9", "10", "12", "14", "18", "21"]
 VDD_PINS_U2 = ["6", "11", "15", "19"]
@@ -28,9 +29,14 @@ PINS = {
     # output: load inductor, series C, R3, DC feed, ESD, connector
     ("L5", "2"): "/LNA_OUT", ("L5", "1"): "VDD",
     ("C9", "1"): "/LNA_OUT", ("C5", "1"): "/LNA_OUT",
-    ("R3", "2"): "/RF_OUT", ("L3", "2"): "/RF_OUT", ("L3", "1"): "VDD", ("C8", "1"): "/RF_OUT",
+    ("R3", "2"): "/RF_OUT", ("L3", "2"): "/RF_OUT", ("L3", "1"): "/VIN", ("C8", "1"): "/RF_OUT",
     ("JP2", "3"): "/RF_OUT", ("JP2", "1"): "GND", ("JP2", "2"): "GND", ("JP2", "4"): "GND", ("JP2", "5"): "GND",
     ("D2", "4"): "GND", ("D2", "7"): "GND",
+    # supply: VIN -> VDD through R7 (+5 V in) or R8 + U1 (+10 V in)
+    ("R7", "1"): "/VIN", ("R7", "2"): "VDD", ("R8", "1"): "/VIN",
+    ("U1", "8"): "VDD", **{("U1", p): "GND" for p in ("2", "3", "4", "6", "7", "9")},
+    ("R10", "1"): "VDD", ("R9", "2"): "GND",
+    ("C4", "2"): "GND", **{(c, "1"): "VDD" for c in ("C11", "C12", "C19")}, **{(c, "2"): "GND" for c in ("C11", "C12", "C19")},
 }
 
 SAME = [
@@ -43,6 +49,9 @@ SAME = [
     [("C8", "2"), ("D2", "3")],                   # ESD behind a DC block: RF_OUT carries VDD
     [("D2", "1"), ("C14", "1")],                  # D2 VCC floats on C14 (SLLS684I 8.2.2 option 2)
     [("C6", "1"), ("C10", "1"), ("C15", "1"), ("C16", "1"), ("C18", "1"), ("U2", "6")],
+    [("R8", "2"), ("C4", "1"), ("U1", "1")],      # LDO input, behind R8
+    [("U1", "5"), ("R10", "2"), ("R9", "1")],     # FB: VDD = 1.205 V x (1 + R10/R9) = 5.12 V
 ]
 
-DNP = {"C5", "D4", "D5"}
+LDO = {"U1", "R8", "R9", "R10", "C4", "C11", "C12", "C19"}   # +10 V option; R7 is a solder jumper
+DNP = {"C5", "D4", "D5"} | LDO

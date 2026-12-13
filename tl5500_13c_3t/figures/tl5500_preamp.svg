@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="630" viewBox="0 0 1420 630"
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="650" viewBox="0 0 1420 650"
      font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
-<rect width="1420" height="630" fill="#fbfaf7"/>
-<text x="20" y="36" font-size="21" font-weight="bold" fill="#1a1a1a">TL5500 preamp for ¹³C at 3 T (30–33 MHz), +5 V build</text>
+<rect width="1420" height="650" fill="#fbfaf7"/>
+<text x="20" y="36" font-size="21" font-weight="bold" fill="#1a1a1a">TL5500 preamp for ¹³C at 3 T (30–33 MHz)</text>
 <text x="20" y="56" font-size="12.5" fill="#666">Signal path of kicad/tl5500_13c_3t.kicad_sch, with TI&#x27;s reference designators</text>
 <g transform="translate(0,70)">
 <circle cx="95.0" cy="200.0" r="5" fill="#fff" stroke="#222" stroke-width="1.6"/>
@@ -121,9 +121,9 @@
 <path d="M1180.0,200.0 L1180.0,176.0" fill="none" stroke="#222" stroke-width="1.6"/>
 <path d="M1180.0,80.0 a16,16 0 0 1 0,32 a16,16 0 0 1 0,32 a16,16 0 0 1 0,32" fill="none" stroke="#3f8a5a" stroke-width="2.2"/>
 <text x="1210.0" y="126.0" font-size="12" font-weight="normal" text-anchor="start" fill="#222">L3</text>
-<text x="1210.0" y="141.0" font-size="12" font-weight="normal" text-anchor="start" fill="#222">3.3 µH</text>
+<text x="1210.0" y="141.0" font-size="12" font-weight="normal" text-anchor="start" fill="#222">10 µH</text>
 <path d="M1180.0,80.0 L1180.0,60.0" fill="none" stroke="#222" stroke-width="1.6"/>
-<text x="1180.0" y="52.0" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#2a5db0">VDD</text>
+<text x="1180.0" y="52.0" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#2a5db0">VIN</text>
 <path d="M1230.0,200.0 L1230.0,236.0" fill="none" stroke="#222" stroke-width="1.6"/>
 <path d="M1230.0,244.0 L1230.0,280.0" fill="none" stroke="#222" stroke-width="1.6"/>
 <path d="M1217.0,236.0 L1243.0,236.0" fill="none" stroke="#222" stroke-width="2.4"/>
@@ -140,9 +140,10 @@
 <path d="M1226.0,380.0 L1234.0,380.0" fill="none" stroke="#222" stroke-width="1.6"/>
 <circle cx="1280.0" cy="200.0" r="5" fill="#fff" stroke="#222" stroke-width="1.6"/>
 <text x="1292.0" y="196.0" font-size="12" font-weight="bold" text-anchor="start" fill="#222">RF_OUT</text>
-<text x="1292.0" y="211.0" font-size="11" font-weight="normal" text-anchor="start" fill="#555">JP2 pin 3 · +5 V in</text>
+<text x="1292.0" y="211.0" font-size="11" font-weight="normal" text-anchor="start" fill="#555">JP2 pin 3 · DC in</text>
 </g>
-<text x="20" y="578" font-size="12.5" fill="#333">Values are a first cut for 31.5 MHz, not yet simulated or measured. C1 tunes the input match over 30–33 MHz; L5 and C5 trim the output.</text>
-<text x="20" y="596" font-size="12.5" fill="#333">Not drawn: C5 10 pF across C9 and PIN diodes D4/D5 on MATCH (both DNP). D1 and D2 are TPD2E001 arrays: D1&#x27;s VCC on VDD, D2&#x27;s on C14 220 nF.</text>
-<text x="20" y="614" font-size="12.5" fill="#333">+5 V (about 22 mA) comes in on the output coax through L3, so a bench test needs a bias tee.</text>
+<text x="20" y="580" font-size="12.5" fill="#333">Values are a first cut for 31.5 MHz, not yet simulated or measured. C1 tunes the input match over 30–33 MHz; L5 and C5 trim the output.</text>
+<text x="20" y="598" font-size="12.5" fill="#333">Not drawn: C5 10 pF across C9 and PIN diodes D4/D5 on MATCH (both DNP). D1 and D2 are TPD2E001 arrays: D1&#x27;s VCC on VDD, D2&#x27;s on C14 220 nF.</text>
+<text x="20" y="616" font-size="12.5" fill="#333">DC (about 22 mA) comes in on the output coax through L3 as VIN, so a bench test needs a bias tee.</text>
+<text x="20" y="634" font-size="12.5" fill="#333">VIN feeds VDD (+5 V) through solder jumper R7 (+5 V in) or through the optional LDO U1, TPS715A01 (+10 V in). Never both.</text>
 </svg>

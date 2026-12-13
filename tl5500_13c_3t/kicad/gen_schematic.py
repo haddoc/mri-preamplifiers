@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Generator of the first version of tl5500_13c_3t.kicad_sch (2026-12-10).
+"""Generator of tl5500_13c_3t.kicad_sch (first version 2026-12-10; LDO option and L3 = 10 uH 2026-12-13).
 
     python3 tl5500_13c_3t/kicad/gen_schematic.py <outdir>
 
 It writes a whole file. Once the sheet has been edited in KiCad, do not regenerate it into this
 folder: edit it in place (kicad-sim/schedit.py) or in KiCad. It stays as the record of how the
-first version was drawn and as an example of schgen.py.
+sheet was drawn and as an example of schgen.py.
 """
 import os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -70,8 +70,7 @@ def build():
         S.pwr(c["2"], "GND")
     c18 = rv(S, LIB + "C_220n_X7R_0805", "C18", 104.14, 54.61)
     S.pwr(c18["2"], "GND")
-    S.pwr((154.94, 50.8), "VDD")
-    S.power("PWR_FLAG", 96.52, 50.8); S.wire((96.52, 50.8), (104.14, 50.8))
+    S.pwr((154.94, 50.8), "VDD")                         # driven by U1 OUT (a power output), so no PWR_FLAG here
     S.text("C6 -> pin 6, C16 -> pin 11, C10 -> pin 15, C15 -> pin 19 (TI ref. placement)", 104.14, 40.64)
     # GND pins and exposed pad
     gnd_pins = [u2[n] for n in ("2", "4", "5", "7", "9", "10", "12", "14", "18", "21")]
@@ -100,8 +99,8 @@ def build():
     S.label("LNA_OUT", 190.5, YO)
     r3 = rh(S, LIB + "R_22R_0603", "R3", 223.52, YO)
     S.wire(c9["2"], r3["1"])
-    l3 = rv(S, LIB + "L_3u3_1008", "L3", 233.68, 80.01)
-    S.pwr(l3["1"], "VDD")
+    l3 = rv(S, LIB + "L_10u_1812", "L3", 233.68, 80.01)
+    S.net(l3["1"], "VIN", "u")
     c8 = rv(S, LIB + "C_1n_X7R_0402", "C8", 241.3, 87.63)
     jp2 = S.place(LIB + "Conn_01x05_ASP-142798-01", "JP2", 276.86, YO, refpos=(276.86, 74.93), valpos=(276.86, 92.71), show_value=False)
     S.wire(r3["2"], l3["2"], c8["1"], jp2["3"])
@@ -117,17 +116,50 @@ def build():
     S.pwr(c14["2"], "GND")
     S.wire(d2["4"], d2["7"]); S.pwr(d2["4"], "GND")
 
+    # ---------------------------------------------------------------- supply: VIN (from the coax) -> VDD (+5 V)
+    YS = 35.56
+    S.text("SUPPLY: bridge R7 for +5 V in, OR fit the LDO for +10 V in. NEVER BOTH.", 187.96, 17.78, bold=True)
+    u1 = S.place(LIB + "TPS715A01DRBT-NM", "U1", 220.98, 40.64, dnp=True)
+    r7 = S.place(LIB + "SolderJumper_2_Open", "R7", 213.36, 25.4)
+    r8 = rh(S, LIB + "R_18R_0603", "R8", 195.58, YS, dnp=True)
+    S.wire((185.42, YS), r8["1"]); S.label("VIN", 185.42, YS)
+    S.wire((190.5, YS), (190.5, 25.4), r7["1"])
+    S.wire(r7["2"], (237.49, 25.4), (237.49, YS))
+    c4 = rv(S, LIB + "C_220n_X7R_0805", "C4", 201.93, 39.37, dnp=True)
+    S.pwr(c4["2"], "GND")
+    S.wire(r8["2"], c4["1"], u1["1"])
+    S.power("PWR_FLAG", 205.74, YS)
+    for n in ("2", "3", "4", "6", "7", "9"):             # NC pins to GND for heat (SBVS047I table 4-1)
+        S.wire(u1[n], (u1[n][0], 53.34))
+    S.wire((u1["2"][0], 53.34), (u1["9"][0], 53.34))
+    S.pwr((u1["4"][0], 53.34), "GND")
+    r10 = rv(S, LIB + "R_3k9_0603", "R10", 240.03, 39.37, dnp=True)
+    r9 = rv(S, LIB + "R_1k2_0603", "R9", 240.03, 49.53, dnp=True)
+    S.wire(r10["2"], (240.03, 44.45), r9["1"])
+    S.wire(u1["5"], (236.22, u1["5"][1]), (236.22, 44.45), (240.03, 44.45))
+    S.pwr(r9["2"], "GND")
+    for ref, x in (("C11", 250.19), ("C12", 260.35), ("C19", 270.51)):
+        c = rv(S, LIB + "C_220n_X7R_0805", ref, x, 39.37, dnp=True)
+        S.pwr(c["2"], "GND")
+    S.wire(u1["8"], (270.51, YS))
+    S.pwr((246.38, YS), "VDD")
+
     # ---------------------------------------------------------------- notes
-    S.text("TL5500 low-noise preamplifier for 13C at 3 T: 30.96 MHz (2.89 T) to 32.13 MHz (3.0 T), +5 V only", 20.32, 25.4, 1.524, bold=True)
-    S.text("Circuit: TI SLAS093C Fig. 29 in its +5 V form (no TPS715A01 LDO, R7-R10, C4, C11, C12, C19), TI reference designators kept; C20 added.\n"
-           "VDD (+5 V, about 22 mA) comes in on the output coax through L3. Every part is non-magnetic: see the Non-magnetic field of each symbol.",
+    S.text("TL5500 low-noise preamplifier for 13C at 3 T: 30.96 MHz (2.89 T) to 32.13 MHz (3.0 T)", 20.32, 25.4, 1.524, bold=True)
+    S.text("Circuit: TI SLAS093C Fig. 29, TI reference designators kept; C20 added.  DC (about 22 mA) comes in on the output coax through L3 as VIN.\n"
+           "VDD is the +5 V rail (TI: VREG).  Every part is non-magnetic: see the Non-magnetic field of each symbol.",
            20.32, 33.02)
     S.text("FIRST-CUT MATCHING VALUES, NOT YET SIMULATED OR MEASURED (TI specifies the TL5500 only at 63.87 / 127.74 MHz):\n"
            "Input L network kept at TI's Q = 1.25 (X_L1 = 62 Ω, X_C1 = 102 Ω):  L1 = 307 nH air core;  C1 + C20 = 30-62 pF covers the ~50 pF needed.\n"
            "C7 = 470 pF and C17 = 820 pF keep TI's reactances (12 Ω, 6 Ω).  Output: C9 = 39 pF into R3 + 50 Ω, L5 = 680 nH resonates\n"
-           "the IC output capacitance (6.6 pF, from both TI columns).  L3 = 3.3 µH: 670 Ω at 32 MHz.  Derivation: tl5500_13c_3t/README.md.",
+           "the IC output capacitance (6.6 pF, from both TI columns).  L3 = 10 µH: 2 kΩ at 32 MHz (SRF 70 MHz min).  Derivation: tl5500_13c_3t/README.md.",
            20.32, 144.78)
-    S.text("DNP: C5 (output trim), D4, D5 (MPP4201-206 PIN diodes, active detuning option).  JP1, JP2: Samtec ASP-142798-01 (TI reference).", 20.32, 166.37)
+    S.text("SUPPLY OPTIONS (the sheet and BOM show the +5 V build):\n"
+           "+5 V in (default):  bridge R7 with solder;  U1, R8, R9, R10, C4, C11, C12, C19 not fitted.\n"
+           "+10 V in (7 V to 10.5 V):  leave R7 OPEN;  fit those eight parts.  VDD = 1.205 V x (1 + R10/R9) = 5.12 V.\n"
+           "R7 bridged with +10 V in puts 10 V on U2 (absolute maximum 6 V) and destroys it.",
+           20.32, 160.02)
+    S.text("DNP: C5 (output trim), D4, D5 (MPP4201-206 PIN diodes, active detuning option), LDO option.  JP1, JP2: Samtec ASP-142798-01 (TI reference).", 20.32, 166.37)
     return S
 
 

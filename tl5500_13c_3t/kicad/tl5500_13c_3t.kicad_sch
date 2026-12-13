@@ -5202,7 +5202,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "mri_preamp:L_3u3_1008"
+		(symbol "mri_preamp:L_10u_1812"
 			(pin_numbers
 				(hide yes)
 			)
@@ -5225,7 +5225,7 @@
 					)
 				)
 			)
-			(property "Value" "3.3u"
+			(property "Value" "10u"
 				(at 1.905 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5235,7 +5235,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Inductor_SMD:L_1008_2520Metric"
+			(property "Footprint" "Inductor_SMD:L_1812_4532Metric"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5246,7 +5246,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.coilcraft.com/pdfs/1008cs.pdf"
+			(property "Datasheet" "https://www.coilcraft.com/pdfs/1812cs.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5257,7 +5257,7 @@
 					)
 				)
 			)
-			(property "Description" "Ceramic chip inductor 3.3 uH 5% 1008, Ag-Pd-Pt termination (L)"
+			(property "Description" "Ceramic chip inductor 10 uH 5% 1812, SRF 70 MHz min, 7.7 Ohm max, 190 mA, Ag-Pd-Pt termination (L)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5301,7 +5301,7 @@
 					)
 				)
 			)
-			(property "Manufacturer Part Number" "1008CS-332XJLC"
+			(property "Manufacturer Part Number" "1812CS-103XJLC"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5323,7 +5323,7 @@
 					)
 				)
 			)
-			(property "Supplier Part Number" "Coilcraft direct (L termination not stocked at DigiKey)"
+			(property "Supplier Part Number" "Coilcraft direct (not listed at DigiKey)"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5334,7 +5334,7 @@
 					)
 				)
 			)
-			(property "Package" "1008"
+			(property "Package" "1812"
 				(at 0 -20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5345,7 +5345,7 @@
 					)
 				)
 			)
-			(property "Non-magnetic" "ceramic core, termination L = Ag-Pd-Pt glass frit, no Ni (Coilcraft 1008CS datasheet); R termination has Ni: do not substitute"
+			(property "Non-magnetic" "ceramic core, termination L = Ag-Pd-Pt glass frit, no Ni (Coilcraft 1812CS datasheet, Doc 105-1); R termination has Ni: do not substitute"
 				(at 0 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5356,7 +5356,7 @@
 					)
 				)
 			)
-			(symbol "L_3u3_1008_0_1"
+			(symbol "L_10u_1812_0_1"
 				(arc
 					(start 0 2.54)
 					(mid 0.6323 1.905)
@@ -5406,7 +5406,7 @@
 					)
 				)
 			)
-			(symbol "L_3u3_1008_1_1"
+			(symbol "L_10u_1812_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -5429,6 +5429,982 @@
 					(at 0 -3.81 90)
 					(length 1.27)
 					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "mri_preamp:TPS715A01DRBT-NM"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -10.16 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "TPS715A01DRBT-NM"
+				(at -10.16 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_DFN_QFN:Texas_DRB0008A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps715a.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "LDO 80 mA, 24 V in, adjustable 1.205-15 V, non-magnetic VSON-8 3x3"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "LDO regulator adjustable non-magnetic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Texas Instruments"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part Number" "TPS715A01DRBT-NM"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supplier" "DigiKey"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supplier Part Number" "296-29498-1-ND"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "VSON-8 3x3 (DRB)"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Non-magnetic" "TI non-magnetic DRB package (-NM; SLAS093C p.1 and Table 1, ti.com TPS715A page: non-magnetic 3x3 package for medical imaging)"
+				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPS715A01DRBT-NM_0_1"
+				(rectangle
+					(start -10.16 7.62)
+					(end 10.16 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TPS715A01DRBT-NM_1_1"
+				(pin power_in line
+					(at -12.7 5.08 0)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 12.7 5.08 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 12.7 0 180)
+					(length 2.54)
+					(name "FB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -10.16 90)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -10.16 90)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -10.16 90)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -10.16 90)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -10.16 90)
+					(length 2.54)
+					(name "EP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "mri_preamp:SolderJumper_2_Open"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder jumper, open as made: PCB copper, no part to buy"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "-"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part Number" "-"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supplier" "-"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supplier Part Number" "-"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "PCB pads"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Non-magnetic" "PCB copper closed with solder, no component"
+				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_0_1"
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "mri_preamp:R_3k9_0603"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "3.9k"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ims-resistors.com"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Res 3.9k Ohm 1% 0603 non-magnetic thick film (IMS RC3)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "IMS (International Manufacturing Services)"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part Number" "RC3-0603-3901F"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supplier" "IMS"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supplier Part Number" "IMS direct (quote)"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0603"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Non-magnetic" "IMS non-magnetic RC series; TI SLAS093C Table 1 lists this value as RC3-0402, 0603 used here; availability not checked"
+				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_3k9_0603_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_3k9_0603_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "mri_preamp:R_1k2_0603"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "1.2k"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ims-resistors.com"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Res 1.2k Ohm 1% 0603 non-magnetic thick film (IMS RC3)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "IMS (International Manufacturing Services)"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part Number" "RC3-0603-1201F"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supplier" "IMS"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supplier Part Number" "IMS direct (quote)"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0603"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Non-magnetic" "IMS non-magnetic RC series; TI SLAS093C Table 1 lists this value as RC3-0402, 0603 used here; availability not checked"
+				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_1k2_0603_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1k2_0603_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -9998,94 +10974,6 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 96.52 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "033e0f84-e7bb-5a1f-a020-6bec66fd62eb")
-		(property "Reference" "#FLGTL550013C3T020"
-			(at 96.52 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 96.52 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 96.52 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 96.52 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "212d6ef6-0740-54ed-9e76-9e3bd3455f57")
-		)
-		(instances
-			(project "tl5500_13c_3t"
-				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
-					(reference "#FLGTL550013C3T020")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 96.52 50.8) (xy 104.14 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9368c7b4-bc11-51d2-8c92-41907352141f")
-	)
 	(text "C6 -> pin 6, C16 -> pin 11, C10 -> pin 15, C15 -> pin 19 (TI ref. placement)"
 		(exclude_from_sim no)
 		(at 104.14 40.64 0)
@@ -10105,7 +10993,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f1806163-c854-5de8-b59f-685ea1e9844d")
+		(uuid "c38f7b7c-c8ef-58ec-87a6-ff8dbe9ca25a")
 	)
 	(wire
 		(pts
@@ -10115,7 +11003,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "989b36b5-4a28-58ec-b42c-8ce8f3a6440a")
+		(uuid "4aeb25c4-e7b6-507d-8b3f-3a845f3899de")
 	)
 	(wire
 		(pts
@@ -10125,7 +11013,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1001e337-2c9e-5ec0-92ef-2d5f4dd6529b")
+		(uuid "cf7aa895-27a1-5186-981f-df4d6ba9d3c1")
 	)
 	(wire
 		(pts
@@ -10135,7 +11023,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "22c1821b-0242-58fb-bde2-669bd8947e72")
+		(uuid "7925ddd9-ef4c-52d3-91ae-5b337d972af2")
 	)
 	(wire
 		(pts
@@ -10145,7 +11033,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "09a79e3c-1301-5d62-af1e-80a4db219d2c")
+		(uuid "1e5f7b59-7e76-5743-9bda-8c398a522a89")
 	)
 	(wire
 		(pts
@@ -10155,7 +11043,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d836a3c0-2657-5730-9d46-437bc2ccd2a5")
+		(uuid "c7c25ebf-1b96-58ff-bccf-5385a5e6fe20")
 	)
 	(wire
 		(pts
@@ -10165,7 +11053,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ff808d33-4510-5103-b2b6-18c90e0affde")
+		(uuid "7a1f9ed5-e882-5eaa-87a7-7a6af6e9474f")
 	)
 	(wire
 		(pts
@@ -10175,7 +11063,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6598d39f-2591-5e4e-8f95-2d1ec7d282cf")
+		(uuid "1d1ed331-80ba-54fc-abd7-bad6e418079e")
 	)
 	(wire
 		(pts
@@ -10185,7 +11073,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "44542685-c6cd-5f71-8faf-06d177cb81c0")
+		(uuid "c6ff15ee-9d1c-5238-86e6-bd780dcd33b4")
 	)
 	(wire
 		(pts
@@ -10195,7 +11083,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f100328c-dd46-50f5-b58a-ca461488aad0")
+		(uuid "7da6eed8-f280-56ae-ad2a-a34be184edb7")
 	)
 	(wire
 		(pts
@@ -10205,7 +11093,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "60db946b-17a4-59dc-8347-2ee04eefa2be")
+		(uuid "0ea78a57-010b-5cbc-8efd-0251496f3989")
 	)
 	(wire
 		(pts
@@ -10215,7 +11103,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "81fce8d9-a290-5e0d-8898-c52049d52292")
+		(uuid "09ba979e-8143-5591-9fec-10e5e35bfc03")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -10227,8 +11115,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "fd3d20d0-ad53-5a4d-821e-b012cf04cd9b")
-		(property "Reference" "#PWRTL550013C3T021"
+		(uuid "9c2af695-8f01-594d-957e-f353c7bfcadf")
+		(property "Reference" "#PWRTL550013C3T020"
 			(at 165.1 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -10283,12 +11171,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "9381091b-6ca7-5dc8-90bd-88138d8078f8")
+			(uuid "b437c84d-9176-549c-9478-fd33f3869742")
 		)
 		(instances
 			(project "tl5500_13c_3t"
 				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
-					(reference "#PWRTL550013C3T021")
+					(reference "#PWRTL550013C3T020")
 					(unit 1)
 				)
 			)
@@ -10304,8 +11192,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "66249c7c-84ee-5ec2-8eb3-6b8df036ac30")
-		(property "Reference" "#FLGTL550013C3T022"
+		(uuid "bb38c422-18e2-5945-8a26-f9901fbac81c")
+		(property "Reference" "#FLGTL550013C3T021"
 			(at 182.88 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -10361,12 +11249,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "c2b6f190-4606-5a3d-a73b-5d98b86a2143")
+			(uuid "78e9e850-5488-5854-a65a-9e09b8651a09")
 		)
 		(instances
 			(project "tl5500_13c_3t"
 				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
-					(reference "#FLGTL550013C3T022")
+					(reference "#FLGTL550013C3T021")
 					(unit 1)
 				)
 			)
@@ -10380,7 +11268,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ba16bd7a-4017-5d0b-9029-1487424dee93")
+		(uuid "febd509b-fb65-51ca-8647-475eb46c9758")
 	)
 	(wire
 		(pts
@@ -10390,7 +11278,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f9f0a33d-6043-5f5d-af3f-35f733cb6ebe")
+		(uuid "f802e169-0eac-5617-8962-6ae4ef49589d")
 	)
 	(symbol
 		(lib_id "mri_preamp:C_100p_C0G_0603")
@@ -10547,7 +11435,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "57a32562-4352-52fc-9066-872463fd451c")
+		(uuid "80442ed9-92f0-5332-82e1-96bdc29771bb")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -10559,8 +11447,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f96626a9-0760-5226-9df6-0cd09d45eca5")
-		(property "Reference" "#PWRTL550013C3T023"
+		(uuid "5345f76c-7d77-5c5c-afa1-e9f289637500")
+		(property "Reference" "#PWRTL550013C3T022"
 			(at 193.04 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -10615,12 +11503,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "860d3251-4469-5e87-a524-3d489af771ea")
+			(uuid "a1f00e51-6616-59f5-ac27-97afd06426e9")
 		)
 		(instances
 			(project "tl5500_13c_3t"
 				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
-					(reference "#PWRTL550013C3T023")
+					(reference "#PWRTL550013C3T022")
 					(unit 1)
 				)
 			)
@@ -10634,7 +11522,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9a612708-682d-5d5a-9e15-edf0004d76ad")
+		(uuid "83541a0a-f1d4-561e-96fc-1a6a16219ca3")
 	)
 	(symbol
 		(lib_id "mri_preamp:R_18R_0603")
@@ -10938,7 +11826,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "369f6a30-33b1-5095-8f83-96fec7e94a8e")
+		(uuid "57dab1bd-2989-5141-84ef-1836549545eb")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -10950,8 +11838,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e95bb845-1320-50a5-b471-1a19af9a9c07")
-		(property "Reference" "#PWRTL550013C3T024"
+		(uuid "f96626a9-0760-5226-9df6-0cd09d45eca5")
+		(property "Reference" "#PWRTL550013C3T023"
 			(at 203.2 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -11006,12 +11894,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "84bcf901-4bc4-54e5-8738-40bd5ebff100")
+			(uuid "860d3251-4469-5e87-a524-3d489af771ea")
 		)
 		(instances
 			(project "tl5500_13c_3t"
 				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
-					(reference "#PWRTL550013C3T024")
+					(reference "#PWRTL550013C3T023")
 					(unit 1)
 				)
 			)
@@ -11183,7 +12071,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "27c10089-3669-5fa2-8bf5-9dc1828f1baf")
+		(uuid "9b701f25-9146-5b7e-918b-6d96a12888aa")
 	)
 	(symbol
 		(lib_id "power:VDD")
@@ -11195,8 +12083,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "beba2414-71b5-51e1-8a33-d7567e9d8ea4")
-		(property "Reference" "#PWRTL550013C3T025"
+		(uuid "e95bb845-1320-50a5-b471-1a19af9a9c07")
+		(property "Reference" "#PWRTL550013C3T024"
 			(at 200.66 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -11251,12 +12139,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "b117e3f7-709d-598d-8a20-1da71bb132e3")
+			(uuid "84bcf901-4bc4-54e5-8738-40bd5ebff100")
 		)
 		(instances
 			(project "tl5500_13c_3t"
 				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
-					(reference "#PWRTL550013C3T025")
+					(reference "#PWRTL550013C3T024")
 					(unit 1)
 				)
 			)
@@ -11560,7 +12448,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "af2bcaa8-872f-5d2b-bc8e-3be590961014")
+		(uuid "a5f78d90-6cfd-5156-baaa-257707e9cc97")
 	)
 	(wire
 		(pts
@@ -11570,7 +12458,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "87af8c7b-0b08-5d55-8acc-34b1c5ab234e")
+		(uuid "ae4adbda-3bbf-5124-8318-bda81f15125c")
 	)
 	(wire
 		(pts
@@ -11580,7 +12468,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "91432f5c-e31d-5820-8ee7-d2a0f54cb456")
+		(uuid "e21c76c9-f999-5d95-ad2b-4dad8a679160")
 	)
 	(wire
 		(pts
@@ -11590,7 +12478,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d6368faa-8f46-59b5-a375-32a9d5ed1962")
+		(uuid "737ec8ec-417e-5aaf-8b7c-d1212c7dfd08")
 	)
 	(label "LNA_OUT"
 		(at 190.5 83.82 0)
@@ -11755,10 +12643,10 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9e7a36b2-0c15-52bc-b0ad-91597f19a1d6")
+		(uuid "5a4b0c0f-279b-5877-9062-f2def180be74")
 	)
 	(symbol
-		(lib_id "mri_preamp:L_3u3_1008")
+		(lib_id "mri_preamp:L_10u_1812")
 		(at 233.68 80.01 0)
 		(unit 1)
 		(body_style 1)
@@ -11779,7 +12667,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "3.3u"
+		(property "Value" "10u"
 			(at 236.22 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11790,7 +12678,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_1008_2520Metric"
+		(property "Footprint" "Inductor_SMD:L_1812_4532Metric"
 			(at 233.68 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -11801,7 +12689,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.coilcraft.com/pdfs/1008cs.pdf"
+		(property "Datasheet" "https://www.coilcraft.com/pdfs/1812cs.pdf"
 			(at 233.68 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -11812,7 +12700,7 @@
 				)
 			)
 		)
-		(property "Description" "Ceramic chip inductor 3.3 uH 5% 1008, Ag-Pd-Pt termination (L)"
+		(property "Description" "Ceramic chip inductor 10 uH 5% 1812, SRF 70 MHz min, 7.7 Ohm max, 190 mA, Ag-Pd-Pt termination (L)"
 			(at 233.68 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -11834,7 +12722,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "1008CS-332XJLC"
+		(property "Manufacturer Part Number" "1812CS-103XJLC"
 			(at 233.68 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -11856,7 +12744,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number" "Coilcraft direct (L termination not stocked at DigiKey)"
+		(property "Supplier Part Number" "Coilcraft direct (not listed at DigiKey)"
 			(at 233.68 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -11867,7 +12755,7 @@
 				)
 			)
 		)
-		(property "Package" "1008"
+		(property "Package" "1812"
 			(at 233.68 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -11878,7 +12766,7 @@
 				)
 			)
 		)
-		(property "Non-magnetic" "ceramic core, termination L = Ag-Pd-Pt glass frit, no Ni (Coilcraft 1008CS datasheet); R termination has Ni: do not substitute"
+		(property "Non-magnetic" "ceramic core, termination L = Ag-Pd-Pt glass frit, no Ni (Coilcraft 1812CS datasheet, Doc 105-1); R termination has Ni: do not substitute"
 			(at 233.68 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -11912,84 +12800,17 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "cb1cd656-4562-5842-9a1c-83fc3651c9ea")
+		(uuid "932759cc-bf7e-5bd6-a9ba-a3bbf8145e4f")
 	)
-	(symbol
-		(lib_id "power:VDD")
-		(at 233.68 73.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f56b6314-0fa2-5fab-8973-cfbc2a4838ae")
-		(property "Reference" "#PWRTL550013C3T026"
-			(at 233.68 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+	(label "VIN"
+		(at 233.68 73.66 90)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify left bottom)
 		)
-		(property "Value" "VDD"
-			(at 233.68 70.104 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 233.68 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 233.68 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \\\"VDD\\\""
-			(at 233.68 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0f1ebf8e-eb5d-5fce-bb4f-164505a5ae63")
-		)
-		(instances
-			(project "tl5500_13c_3t"
-				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
-					(reference "#PWRTL550013C3T026")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "a2ba7d57-1369-5c39-b6ed-58e821d635a0")
 	)
 	(symbol
 		(lib_id "mri_preamp:C_1n_X7R_0402")
@@ -12301,7 +13122,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4d9fdf25-7bc1-5c89-af8f-e9938c02fab6")
+		(uuid "0e192ad2-5e1d-5f39-a023-5f5684cde571")
 	)
 	(wire
 		(pts
@@ -12311,7 +13132,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a5912fa7-8350-5b09-bd4d-d4e7029cc826")
+		(uuid "aaaeb482-b8f2-5d90-9c6d-5959869589b1")
 	)
 	(wire
 		(pts
@@ -12321,7 +13142,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "df61d4a3-1d68-5c54-af5b-316efc89519b")
+		(uuid "98597fec-0b05-55ab-9c7c-807b5596be07")
 	)
 	(label "RF_OUT"
 		(at 254 83.82 0)
@@ -12341,7 +13162,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "dbaf1923-4a45-530d-8f3e-141c4506a2b2")
+		(uuid "0247caed-3069-53cc-b545-ecb0d71e2dab")
 	)
 	(wire
 		(pts
@@ -12351,7 +13172,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a7d82344-65fa-51fe-8773-dd18e96a04a8")
+		(uuid "b2ab61c1-db51-5753-95e6-7c61bae9368d")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -12363,8 +13184,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "6c98b0f7-3cf1-5e7e-bd24-218010ae33e3")
-		(property "Reference" "#PWRTL550013C3T027"
+		(uuid "beba2414-71b5-51e1-8a33-d7567e9d8ea4")
+		(property "Reference" "#PWRTL550013C3T025"
 			(at 271.78 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -12419,12 +13240,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "6b7a3143-7c46-5d18-b269-4375e445f759")
+			(uuid "b117e3f7-709d-598d-8a20-1da71bb132e3")
 		)
 		(instances
 			(project "tl5500_13c_3t"
 				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
-					(reference "#PWRTL550013C3T027")
+					(reference "#PWRTL550013C3T025")
 					(unit 1)
 				)
 			)
@@ -12438,7 +13259,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f3877e71-9a8a-5d9b-bbdb-9e7702efeead")
+		(uuid "c785c750-aab3-5112-bdb5-03f811cbb254")
 	)
 	(wire
 		(pts
@@ -12448,7 +13269,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b82067b3-cd0d-5299-93a1-e4f1e6357cdb")
+		(uuid "bb109f7f-7d3f-5ab4-84e7-b460f4b3165a")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -12460,8 +13281,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3a323477-5dba-5e5c-87d1-96b03d787c01")
-		(property "Reference" "#PWRTL550013C3T028"
+		(uuid "f56b6314-0fa2-5fab-8973-cfbc2a4838ae")
+		(property "Reference" "#PWRTL550013C3T026"
 			(at 271.78 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -12516,12 +13337,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "a49650b7-0040-51c5-babb-5f45bf7a715b")
+			(uuid "0f1ebf8e-eb5d-5fce-bb4f-164505a5ae63")
 		)
 		(instances
 			(project "tl5500_13c_3t"
 				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
-					(reference "#PWRTL550013C3T028")
+					(reference "#PWRTL550013C3T026")
 					(unit 1)
 				)
 			)
@@ -12706,7 +13527,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a3e938f9-b8e8-58bf-83f9-baf7b2ff11d3")
+		(uuid "81ff980b-4cf9-5359-849a-b009fb2477ea")
 	)
 	(no_connect
 		(at 241.3 111.76)
@@ -12720,7 +13541,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2f3afcde-27c4-5926-aaad-fd7377bff7db")
+		(uuid "a0fc17ad-f021-5d41-b975-ecbc9a8c63eb")
 	)
 	(wire
 		(pts
@@ -12730,7 +13551,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "02a16eb4-846b-5225-880d-ff4310ecb188")
+		(uuid "481c587b-54fa-58e6-9016-a58295971405")
 	)
 	(symbol
 		(lib_id "mri_preamp:C_220n_X7R_0805")
@@ -12887,7 +13708,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c380a03f-b271-56c0-aad8-4d7c86d5c682")
+		(uuid "4feb1409-5f7d-54ef-b6fd-d2dae6af7ba9")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -12899,8 +13720,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "6ded824f-e1dd-5501-a562-31a4708d39e5")
-		(property "Reference" "#PWRTL550013C3T029"
+		(uuid "6c98b0f7-3cf1-5e7e-bd24-218010ae33e3")
+		(property "Reference" "#PWRTL550013C3T027"
 			(at 261.62 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -12955,12 +13776,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "99ef09e1-ebe7-5e2a-a506-7ba34bf6b21c")
+			(uuid "6b7a3143-7c46-5d18-b269-4375e445f759")
 		)
 		(instances
 			(project "tl5500_13c_3t"
 				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
-					(reference "#PWRTL550013C3T029")
+					(reference "#PWRTL550013C3T027")
 					(unit 1)
 				)
 			)
@@ -12974,7 +13795,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b1dcc865-dcc3-5e73-b320-f3019e440bdb")
+		(uuid "bf47a576-065a-5b16-aac3-88690f78f07b")
 	)
 	(wire
 		(pts
@@ -12984,7 +13805,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d8a50a84-6652-5131-bbe2-2c421806161c")
+		(uuid "d813233d-2c96-5c9a-b4ea-b171ce9ead50")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -12996,8 +13817,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "514a5d65-b783-5934-b538-1ecabc11b529")
-		(property "Reference" "#PWRTL550013C3T030"
+		(uuid "3a323477-5dba-5e5c-87d1-96b03d787c01")
+		(property "Reference" "#PWRTL550013C3T028"
 			(at 251.46 127 0)
 			(hide yes)
 			(show_name no)
@@ -13052,18 +13873,2267 @@
 			)
 		)
 		(pin "1"
-			(uuid "3b5fa8c4-7ac4-504c-8713-3f5a9cb83c54")
+			(uuid "a49650b7-0040-51c5-babb-5f45bf7a715b")
 		)
 		(instances
 			(project "tl5500_13c_3t"
 				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
-					(reference "#PWRTL550013C3T030")
+					(reference "#PWRTL550013C3T028")
 					(unit 1)
 				)
 			)
 		)
 	)
-	(text "TL5500 low-noise preamplifier for 13C at 3 T: 30.96 MHz (2.89 T) to 32.13 MHz (3.0 T), +5 V only"
+	(text "SUPPLY: bridge R7 for +5 V in, OR fit the LDO for +10 V in. NEVER BOTH."
+		(exclude_from_sim no)
+		(at 187.96 17.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "90d97c7f-aec4-5562-b6b1-286161560c15")
+	)
+	(symbol
+		(lib_id "mri_preamp:TPS715A01DRBT-NM")
+		(at 220.98 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "3448cf58-829e-58f7-80bf-8af3837824a0")
+		(property "Reference" "U1"
+			(at 210.82 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TPS715A01DRBT-NM"
+			(at 210.82 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:Texas_DRB0008A"
+			(at 220.98 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps715a.pdf"
+			(at 220.98 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "LDO 80 mA, 24 V in, adjustable 1.205-15 V, non-magnetic VSON-8 3x3"
+			(at 220.98 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 220.98 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TPS715A01DRBT-NM"
+			(at 220.98 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "DigiKey"
+			(at 220.98 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "296-29498-1-ND"
+			(at 220.98 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "VSON-8 3x3 (DRB)"
+			(at 220.98 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Non-magnetic" "TI non-magnetic DRB package (-NM; SLAS093C p.1 and Table 1, ti.com TPS715A page: non-magnetic 3x3 package for medical imaging)"
+			(at 220.98 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6d862fa5-1028-56e2-80fc-2b1c589f4542")
+		)
+		(pin "8"
+			(uuid "6adce925-be0d-5ac0-9155-4fae47cd2fce")
+		)
+		(pin "5"
+			(uuid "e31f176b-8162-5a45-a0d1-58a01391ec04")
+		)
+		(pin "2"
+			(uuid "36256db3-cc2e-5a28-a84f-4da7ca055a45")
+		)
+		(pin "3"
+			(uuid "ebf2bb86-f9e7-5cdc-b919-ad9ac34f5f0c")
+		)
+		(pin "4"
+			(uuid "c21eb7ca-7e5a-5e39-84bf-b0f1223579f7")
+		)
+		(pin "6"
+			(uuid "0951e91f-996d-5eaa-a37a-e1f618f0aba1")
+		)
+		(pin "7"
+			(uuid "d3bf9e1c-6c22-5dbc-add3-3c8a5b3f05f8")
+		)
+		(pin "9"
+			(uuid "936425fa-ef08-502d-9ba7-cb2a802a0f00")
+		)
+		(instances
+			(project "tl5500_13c_3t"
+				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mri_preamp:SolderJumper_2_Open")
+		(at 213.36 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "56df1171-d47b-5789-b7cd-8ef450162dac")
+		(property "Reference" "R7"
+			(at 213.36 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper"
+			(at 213.36 22.352 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 213.36 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.36 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder jumper, open as made: PCB copper, no part to buy"
+			(at 213.36 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "-"
+			(at 213.36 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "-"
+			(at 213.36 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "-"
+			(at 213.36 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "-"
+			(at 213.36 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "PCB pads"
+			(at 213.36 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Non-magnetic" "PCB copper closed with solder, no component"
+			(at 213.36 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f9245e96-3336-5103-a806-6b09cad45ed2")
+		)
+		(pin "2"
+			(uuid "44aee288-02a4-5490-9aeb-34a228a1b785")
+		)
+		(instances
+			(project "tl5500_13c_3t"
+				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mri_preamp:R_18R_0603")
+		(at 195.58 35.56 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "ea5334d0-3489-5f82-95d3-c17a526b379e")
+		(property "Reference" "R8"
+			(at 195.58 30.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "18"
+			(at 195.58 32.512 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 195.58 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ims-resistors.com"
+			(at 195.58 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Res 18 Ohm 1% 0603 non-magnetic thick film (IMS RC3)"
+			(at 195.58 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "IMS (International Manufacturing Services)"
+			(at 195.58 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "RC3-0603-18R0F"
+			(at 195.58 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "IMS"
+			(at 195.58 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "IMS direct (quote)"
+			(at 195.58 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 195.58 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Non-magnetic" "IMS non-magnetic RC series, as listed in TI SLAS093C Table 1; availability not checked"
+			(at 195.58 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4ba854ba-8482-5ef2-abf5-e36ffd293d90")
+		)
+		(pin "2"
+			(uuid "f46bb480-4663-5ace-bd63-3fd965e6ff6e")
+		)
+		(instances
+			(project "tl5500_13c_3t"
+				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 185.42 35.56) (xy 191.77 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e3bd47b-e78f-58ad-8588-a0aee6e60a52")
+	)
+	(label "VIN"
+		(at 185.42 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0d37ea77-671e-5d56-9d3a-c83c0e673358")
+	)
+	(wire
+		(pts
+			(xy 190.5 35.56) (xy 190.5 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "555f2aa5-9ea6-5bb8-9eab-aa9e6a4b3142")
+	)
+	(wire
+		(pts
+			(xy 190.5 25.4) (xy 208.28 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de05038c-e146-589c-9f00-dd4df617a08b")
+	)
+	(wire
+		(pts
+			(xy 218.44 25.4) (xy 237.49 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87ba8f2b-44b6-58cc-a2be-23934a1332bb")
+	)
+	(wire
+		(pts
+			(xy 237.49 25.4) (xy 237.49 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "048c8a3a-3c5b-5601-bb87-434d413bef13")
+	)
+	(symbol
+		(lib_id "mri_preamp:C_220n_X7R_0805")
+		(at 201.93 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "eeb5c53a-d195-52e7-a4a9-62182d384d68")
+		(property "Reference" "C4"
+			(at 204.47 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220n"
+			(at 204.47 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 201.93 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.knowlescapacitors.com/getmedia/092ca658-af19-46bf-82db-149c2edc538a/KNO_MLCC_Catalog_1-24_R11_sm"
+			(at 201.93 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Cap 220 nF 10% X7R 25 V 0805, non-magnetic"
+			(at 201.93 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Knowles Syfer"
+			(at 201.93 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "080530250224KXT"
+			(at 201.93 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "DigiKey"
+			(at 201.93 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "DigiKey product 6565246"
+			(at 201.93 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0805"
+			(at 201.93 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Non-magnetic" "Knowles Syfer non-magnetic range: FlexiCap with Cu barrier (no Ni), X7R (KNO MLCC catalog p.73)"
+			(at 201.93 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3638f3ad-5a04-5081-8d7f-15f7e12177a2")
+		)
+		(pin "2"
+			(uuid "5c564750-ad88-5abc-b5c9-dc2004fd56fd")
+		)
+		(instances
+			(project "tl5500_13c_3t"
+				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 201.93 43.18) (xy 201.93 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d970f813-7e1e-59b3-8e87-27555ab963bd")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 201.93 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6ded824f-e1dd-5501-a562-31a4708d39e5")
+		(property "Reference" "#PWRTL550013C3T029"
+			(at 201.93 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 201.93 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 201.93 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 201.93 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground"
+			(at 201.93 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "99ef09e1-ebe7-5e2a-a506-7ba34bf6b21c")
+		)
+		(instances
+			(project "tl5500_13c_3t"
+				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
+					(reference "#PWRTL550013C3T029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 199.39 35.56) (xy 201.93 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7733b33-024c-5706-9980-209d609c5a70")
+	)
+	(wire
+		(pts
+			(xy 201.93 35.56) (xy 208.28 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a3a774b-6f43-5db3-8416-6ad53bc9c087")
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 205.74 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "47ae5746-0455-58e7-a4a3-56575ef5fb1a")
+		(property "Reference" "#FLGTL550013C3T030"
+			(at 205.74 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 205.74 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 205.74 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 205.74 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "922f9c29-5bf1-5355-b762-cbdccbbaa00c")
+		)
+		(instances
+			(project "tl5500_13c_3t"
+				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
+					(reference "#FLGTL550013C3T030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 215.9 50.8) (xy 215.9 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34a3e0dd-ef42-574b-a65d-d77345a5885b")
+	)
+	(wire
+		(pts
+			(xy 218.44 50.8) (xy 218.44 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "521e6337-de53-5fea-858c-a885921d1c5d")
+	)
+	(wire
+		(pts
+			(xy 220.98 50.8) (xy 220.98 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11707ac4-fb6b-5810-9484-b4b56b76ad47")
+	)
+	(wire
+		(pts
+			(xy 223.52 50.8) (xy 223.52 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d855a5c-6154-5e4d-8a10-2b40319d1691")
+	)
+	(wire
+		(pts
+			(xy 226.06 50.8) (xy 226.06 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4ba6039-8bb2-584d-b60b-44b9f8f4088a")
+	)
+	(wire
+		(pts
+			(xy 228.6 50.8) (xy 228.6 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3223837-618d-5c3c-a39a-e73ecf1fb78d")
+	)
+	(wire
+		(pts
+			(xy 215.9 53.34) (xy 228.6 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dca0489f-9ccb-5ab3-93ba-7a3e4f8c46d9")
+	)
+	(wire
+		(pts
+			(xy 220.98 53.34) (xy 220.98 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9b2dab7-23ea-55be-83dd-40cf27e71752")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 220.98 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ef2325b3-3791-5329-81bb-8471105f0f8d")
+		(property "Reference" "#PWRTL550013C3T031"
+			(at 220.98 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 220.98 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 220.98 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 220.98 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground"
+			(at 220.98 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "69faf77d-c982-5522-9bd5-793cfcfd34ce")
+		)
+		(instances
+			(project "tl5500_13c_3t"
+				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
+					(reference "#PWRTL550013C3T031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mri_preamp:R_3k9_0603")
+		(at 240.03 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "66316688-6577-5e0e-8527-652a2ee3eca2")
+		(property "Reference" "R10"
+			(at 242.57 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "3.9k"
+			(at 242.57 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 240.03 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ims-resistors.com"
+			(at 240.03 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Res 3.9k Ohm 1% 0603 non-magnetic thick film (IMS RC3)"
+			(at 240.03 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "IMS (International Manufacturing Services)"
+			(at 240.03 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "RC3-0603-3901F"
+			(at 240.03 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "IMS"
+			(at 240.03 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "IMS direct (quote)"
+			(at 240.03 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 240.03 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Non-magnetic" "IMS non-magnetic RC series; TI SLAS093C Table 1 lists this value as RC3-0402, 0603 used here; availability not checked"
+			(at 240.03 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5989a345-d23a-58ae-9ee1-64cce106aa44")
+		)
+		(pin "2"
+			(uuid "c749bd7c-2976-5188-a107-8b419f9b75fb")
+		)
+		(instances
+			(project "tl5500_13c_3t"
+				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mri_preamp:R_1k2_0603")
+		(at 240.03 49.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "4d3618af-516b-56d1-b19a-94aa623cc76d")
+		(property "Reference" "R9"
+			(at 242.57 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1.2k"
+			(at 242.57 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 240.03 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ims-resistors.com"
+			(at 240.03 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Res 1.2k Ohm 1% 0603 non-magnetic thick film (IMS RC3)"
+			(at 240.03 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "IMS (International Manufacturing Services)"
+			(at 240.03 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "RC3-0603-1201F"
+			(at 240.03 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "IMS"
+			(at 240.03 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "IMS direct (quote)"
+			(at 240.03 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 240.03 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Non-magnetic" "IMS non-magnetic RC series; TI SLAS093C Table 1 lists this value as RC3-0402, 0603 used here; availability not checked"
+			(at 240.03 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e0281e4c-b3f2-552f-935d-133bef8bd105")
+		)
+		(pin "2"
+			(uuid "0403d758-e517-51c1-aa77-5d920b0388fc")
+		)
+		(instances
+			(project "tl5500_13c_3t"
+				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 240.03 43.18) (xy 240.03 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3078800-889c-533f-af16-d33c64a0a04f")
+	)
+	(wire
+		(pts
+			(xy 240.03 44.45) (xy 240.03 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e31e454e-2187-5924-86d6-4c5dcb3439af")
+	)
+	(wire
+		(pts
+			(xy 233.68 40.64) (xy 236.22 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d11d59ab-96b3-5c72-8593-e4f4d5ade141")
+	)
+	(wire
+		(pts
+			(xy 236.22 40.64) (xy 236.22 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a39ec514-5900-56c9-a271-d90f1bbc230d")
+	)
+	(wire
+		(pts
+			(xy 236.22 44.45) (xy 240.03 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c91869ed-cb6c-55c6-bfff-0c64995e8bd0")
+	)
+	(wire
+		(pts
+			(xy 240.03 53.34) (xy 240.03 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06285022-41d7-500d-92dc-50375d6d4363")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 240.03 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4a86dadb-97f6-5901-b50c-a0b61ad3b656")
+		(property "Reference" "#PWRTL550013C3T032"
+			(at 240.03 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 240.03 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 240.03 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 240.03 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground"
+			(at 240.03 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d6e24c0c-fba3-52f5-a52b-102de9ba7256")
+		)
+		(instances
+			(project "tl5500_13c_3t"
+				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
+					(reference "#PWRTL550013C3T032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mri_preamp:C_220n_X7R_0805")
+		(at 250.19 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "b8c32ea8-4867-536e-aecf-0b7430567dab")
+		(property "Reference" "C11"
+			(at 252.73 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220n"
+			(at 252.73 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 250.19 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.knowlescapacitors.com/getmedia/092ca658-af19-46bf-82db-149c2edc538a/KNO_MLCC_Catalog_1-24_R11_sm"
+			(at 250.19 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Cap 220 nF 10% X7R 25 V 0805, non-magnetic"
+			(at 250.19 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Knowles Syfer"
+			(at 250.19 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "080530250224KXT"
+			(at 250.19 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "DigiKey"
+			(at 250.19 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "DigiKey product 6565246"
+			(at 250.19 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0805"
+			(at 250.19 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Non-magnetic" "Knowles Syfer non-magnetic range: FlexiCap with Cu barrier (no Ni), X7R (KNO MLCC catalog p.73)"
+			(at 250.19 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8e0f8670-3ab6-5e97-b414-13d9058f694c")
+		)
+		(pin "2"
+			(uuid "d19ef2ff-6b5f-54ab-a99d-632ac8472a21")
+		)
+		(instances
+			(project "tl5500_13c_3t"
+				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
+					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 250.19 43.18) (xy 250.19 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a22869b0-5c8b-53f9-9f3d-0bfce0cc97d0")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 250.19 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3641acb9-16d3-5508-88d0-582f4ead0b98")
+		(property "Reference" "#PWRTL550013C3T033"
+			(at 250.19 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 250.19 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 250.19 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 250.19 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground"
+			(at 250.19 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c3d9ed88-ce3f-5e41-9101-a2091d273e6a")
+		)
+		(instances
+			(project "tl5500_13c_3t"
+				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
+					(reference "#PWRTL550013C3T033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mri_preamp:C_220n_X7R_0805")
+		(at 260.35 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "8d3b1df5-a55c-5a1d-984e-97e15ebd70de")
+		(property "Reference" "C12"
+			(at 262.89 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220n"
+			(at 262.89 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 260.35 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.knowlescapacitors.com/getmedia/092ca658-af19-46bf-82db-149c2edc538a/KNO_MLCC_Catalog_1-24_R11_sm"
+			(at 260.35 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Cap 220 nF 10% X7R 25 V 0805, non-magnetic"
+			(at 260.35 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Knowles Syfer"
+			(at 260.35 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "080530250224KXT"
+			(at 260.35 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "DigiKey"
+			(at 260.35 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "DigiKey product 6565246"
+			(at 260.35 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0805"
+			(at 260.35 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Non-magnetic" "Knowles Syfer non-magnetic range: FlexiCap with Cu barrier (no Ni), X7R (KNO MLCC catalog p.73)"
+			(at 260.35 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a609854f-4a20-5812-aab0-5ed11c621122")
+		)
+		(pin "2"
+			(uuid "d8b32eff-67c4-5d99-b9bf-753e3b317255")
+		)
+		(instances
+			(project "tl5500_13c_3t"
+				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 260.35 43.18) (xy 260.35 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2be948b6-164c-5fb6-a99b-5c3f311a838d")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 260.35 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1728dc49-4f1d-5c1f-b274-0f8998578b03")
+		(property "Reference" "#PWRTL550013C3T034"
+			(at 260.35 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 260.35 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 260.35 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 260.35 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground"
+			(at 260.35 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "512533d2-cab5-5c9c-b668-e52fa37261e5")
+		)
+		(instances
+			(project "tl5500_13c_3t"
+				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
+					(reference "#PWRTL550013C3T034")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mri_preamp:C_220n_X7R_0805")
+		(at 270.51 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "393ebeac-d784-5ba9-816f-1bf55f344ff1")
+		(property "Reference" "C19"
+			(at 273.05 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220n"
+			(at 273.05 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 270.51 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.knowlescapacitors.com/getmedia/092ca658-af19-46bf-82db-149c2edc538a/KNO_MLCC_Catalog_1-24_R11_sm"
+			(at 270.51 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Cap 220 nF 10% X7R 25 V 0805, non-magnetic"
+			(at 270.51 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Knowles Syfer"
+			(at 270.51 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "080530250224KXT"
+			(at 270.51 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "DigiKey"
+			(at 270.51 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "DigiKey product 6565246"
+			(at 270.51 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0805"
+			(at 270.51 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Non-magnetic" "Knowles Syfer non-magnetic range: FlexiCap with Cu barrier (no Ni), X7R (KNO MLCC catalog p.73)"
+			(at 270.51 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "db9f8437-68da-5ec8-9146-fc3d51ba2b5a")
+		)
+		(pin "2"
+			(uuid "1fc9825b-e3a4-5ed7-9aa9-843470de62a6")
+		)
+		(instances
+			(project "tl5500_13c_3t"
+				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
+					(reference "C19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 270.51 43.18) (xy 270.51 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9f17078-205b-5acb-b944-72dd89e8f028")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 270.51 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7a18b8de-d7b7-5631-8d37-77a5ed82d632")
+		(property "Reference" "#PWRTL550013C3T035"
+			(at 270.51 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 270.51 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 270.51 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 270.51 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground"
+			(at 270.51 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "46284acf-4dcb-5710-81f3-f380c8a5eb41")
+		)
+		(instances
+			(project "tl5500_13c_3t"
+				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
+					(reference "#PWRTL550013C3T035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 233.68 35.56) (xy 270.51 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66f6d474-2d99-52cb-91aa-d1ead801c2fb")
+	)
+	(wire
+		(pts
+			(xy 246.38 35.56) (xy 246.38 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "457e0985-1787-5617-81fc-80f32beee9f3")
+	)
+	(symbol
+		(lib_id "power:VDD")
+		(at 246.38 33.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "00bca4ff-284a-59fa-ac0f-ef44123713ee")
+		(property "Reference" "#PWRTL550013C3T036"
+			(at 246.38 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VDD"
+			(at 246.38 29.464 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 246.38 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \\\"VDD\\\""
+			(at 246.38 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3c7c79bf-ce3e-50ec-801d-7fb53e4e5286")
+		)
+		(instances
+			(project "tl5500_13c_3t"
+				(path "/ebd87552-f008-56db-b3b6-f01f94b67774"
+					(reference "#PWRTL550013C3T036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "TL5500 low-noise preamplifier for 13C at 3 T: 30.96 MHz (2.89 T) to 32.13 MHz (3.0 T)"
 		(exclude_from_sim no)
 		(at 20.32 25.4 0)
 		(effects
@@ -13075,7 +16145,7 @@
 		)
 		(uuid "32eba0d3-a3ff-5869-bd98-75d799a5d730")
 	)
-	(text "Circuit: TI SLAS093C Fig. 29 in its +5 V form (no TPS715A01 LDO, R7-R10, C4, C11, C12, C19), TI reference designators kept; C20 added.\nVDD (+5 V, about 22 mA) comes in on the output coax through L3. Every part is non-magnetic: see the Non-magnetic field of each symbol."
+	(text "Circuit: TI SLAS093C Fig. 29, TI reference designators kept; C20 added.  DC (about 22 mA) comes in on the output coax through L3 as VIN.\nVDD is the +5 V rail (TI: VREG).  Every part is non-magnetic: see the Non-magnetic field of each symbol."
 		(exclude_from_sim no)
 		(at 20.32 33.02 0)
 		(effects
@@ -13084,9 +16154,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "ea42d708-8f20-5591-a724-818de9bd4ff3")
+		(uuid "c5e50737-88f4-50d9-9d93-f2468233c316")
 	)
-	(text "FIRST-CUT MATCHING VALUES, NOT YET SIMULATED OR MEASURED (TI specifies the TL5500 only at 63.87 / 127.74 MHz):\nInput L network kept at TI's Q = 1.25 (X_L1 = 62 Ω, X_C1 = 102 Ω):  L1 = 307 nH air core;  C1 + C20 = 30-62 pF covers the ~50 pF needed.\nC7 = 470 pF and C17 = 820 pF keep TI's reactances (12 Ω, 6 Ω).  Output: C9 = 39 pF into R3 + 50 Ω, L5 = 680 nH resonates\nthe IC output capacitance (6.6 pF, from both TI columns).  L3 = 3.3 µH: 670 Ω at 32 MHz.  Derivation: tl5500_13c_3t/README.md."
+	(text "FIRST-CUT MATCHING VALUES, NOT YET SIMULATED OR MEASURED (TI specifies the TL5500 only at 63.87 / 127.74 MHz):\nInput L network kept at TI's Q = 1.25 (X_L1 = 62 Ω, X_C1 = 102 Ω):  L1 = 307 nH air core;  C1 + C20 = 30-62 pF covers the ~50 pF needed.\nC7 = 470 pF and C17 = 820 pF keep TI's reactances (12 Ω, 6 Ω).  Output: C9 = 39 pF into R3 + 50 Ω, L5 = 680 nH resonates\nthe IC output capacitance (6.6 pF, from both TI columns).  L3 = 10 µH: 2 kΩ at 32 MHz (SRF 70 MHz min).  Derivation: tl5500_13c_3t/README.md."
 		(exclude_from_sim no)
 		(at 20.32 144.78 0)
 		(effects
@@ -13097,7 +16167,18 @@
 		)
 		(uuid "ea82a71a-15ee-5627-a90e-a729d4577bda")
 	)
-	(text "DNP: C5 (output trim), D4, D5 (MPP4201-206 PIN diodes, active detuning option).  JP1, JP2: Samtec ASP-142798-01 (TI reference)."
+	(text "SUPPLY OPTIONS (the sheet and BOM show the +5 V build):\n+5 V in (default):  bridge R7 with solder;  U1, R8, R9, R10, C4, C11, C12, C19 not fitted.\n+10 V in (7 V to 10.5 V):  leave R7 OPEN;  fit those eight parts.  VDD = 1.205 V x (1 + R10/R9) = 5.12 V.\nR7 bridged with +10 V in puts 10 V on U2 (absolute maximum 6 V) and destroys it."
+		(exclude_from_sim no)
+		(at 20.32 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c3ce7efb-354c-50bc-b04e-98f4a3c51355")
+	)
+	(text "DNP: C5 (output trim), D4, D5 (MPP4201-206 PIN diodes, active detuning option), LDO option.  JP1, JP2: Samtec ASP-142798-01 (TI reference)."
 		(exclude_from_sim no)
 		(at 20.32 166.37 0)
 		(effects
@@ -13109,58 +16190,34 @@
 		(uuid "59f25e69-1613-57a9-b526-848db81dcd5c")
 	)
 	(junction
+		(at 223.52 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f80086f3-00df-5e1e-a660-26a8bdc251bb")
+	)
+	(junction
 		(at 134.62 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "52986353-c541-5a1b-ba75-8943637fa1a9")
 	)
 	(junction
-		(at 271.78 78.74)
+		(at 260.35 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8e174d5c-1569-53ad-a5fa-177bbafa1fb0")
+		(uuid "19a5aa5e-7d9b-5f53-add7-9b8162a8e6f7")
 	)
 	(junction
-		(at 167.64 114.3)
+		(at 190.5 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "29b9f72c-f694-50f0-9749-242550b8f86e")
-	)
-	(junction
-		(at 170.18 114.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ac8e3b72-fb15-51c6-8872-1ec8dcdcca65")
-	)
-	(junction
-		(at 154.94 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b2d3d36e-7303-5947-ae98-ab495067cfb5")
-	)
-	(junction
-		(at 104.14 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2d4ac563-06b1-516a-94fe-3662d1e53e9a")
-	)
-	(junction
-		(at 160.02 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bc128906-bb37-5140-8882-7965cb1b94aa")
+		(uuid "630b2b1c-ed1d-5be6-930d-07af08efc7dd")
 	)
 	(junction
 		(at 160.02 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ef24db92-963a-518b-90cb-38770eea0b1e")
-	)
-	(junction
-		(at 172.72 114.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5715193d-740b-5f89-a31b-c1eb0bf3d428")
 	)
 	(junction
 		(at 27.94 83.82)
@@ -13173,24 +16230,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "50a845ba-5afb-5096-96e7-bdf848452764")
-	)
-	(junction
-		(at 43.18 124.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1f58271a-a419-55d8-9b7e-8405a5daec66")
-	)
-	(junction
-		(at 214.63 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5c635f2c-b55c-5b66-b32f-fc16fe1a81d6")
-	)
-	(junction
-		(at 271.78 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2e01fc31-aaaa-599a-9a3b-c949f082b3da")
 	)
 	(junction
 		(at 93.98 88.9)
@@ -13211,22 +16250,166 @@
 		(uuid "d42161f0-5dad-506e-9dd6-711ef27a7111")
 	)
 	(junction
+		(at 251.46 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3bb38fb8-0eac-5682-bfc6-0f6be61d3f1a")
+	)
+	(junction
+		(at 144.78 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "40b7e2c1-69a7-5399-97c1-02cbf6e58193")
+	)
+	(junction
+		(at 201.93 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d4a2e2a1-d830-528d-adbd-3bf6613c4cff")
+	)
+	(junction
+		(at 162.56 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8b1588f3-294e-5f4b-b0b8-0a616b7913e6")
+	)
+	(junction
+		(at 27.94 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b91ed777-568b-5bd5-84a9-82d8b8913a84")
+	)
+	(junction
+		(at 237.49 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "27298f4a-31e2-5a03-a271-a7728c0850c6")
+	)
+	(junction
+		(at 207.01 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "025f83ac-a882-5796-8114-ad2f91f30702")
+	)
+	(junction
+		(at 241.3 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "073540d8-f602-5231-b081-8fc69a593c02")
+	)
+	(junction
+		(at 177.8 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aee747e8-7561-56e8-945c-2d55cdebc862")
+	)
+	(junction
+		(at 114.3 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "68663e93-e98c-503b-9c27-edff763ac0b8")
+	)
+	(junction
+		(at 226.06 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cb6761d7-ce7a-59af-ae01-416e4fe84425")
+	)
+	(junction
+		(at 165.1 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f66beb01-43ae-5596-8bd6-10e7a05638ea")
+	)
+	(junction
+		(at 170.18 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ac8e3b72-fb15-51c6-8872-1ec8dcdcca65")
+	)
+	(junction
+		(at 240.03 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "72c6276a-5b22-5eb8-9e35-9b8b1cc42a91")
+	)
+	(junction
+		(at 205.74 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "56042082-4b27-511a-8e5c-474c622f79d7")
+	)
+	(junction
+		(at 240.03 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "69452e1d-5659-5c76-8dbe-2d65de6b386b")
+	)
+	(junction
+		(at 271.78 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8e174d5c-1569-53ad-a5fa-177bbafa1fb0")
+	)
+	(junction
+		(at 167.64 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "29b9f72c-f694-50f0-9749-242550b8f86e")
+	)
+	(junction
+		(at 154.94 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b2d3d36e-7303-5947-ae98-ab495067cfb5")
+	)
+	(junction
+		(at 160.02 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bc128906-bb37-5140-8882-7965cb1b94aa")
+	)
+	(junction
+		(at 172.72 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5715193d-740b-5f89-a31b-c1eb0bf3d428")
+	)
+	(junction
+		(at 43.18 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1f58271a-a419-55d8-9b7e-8405a5daec66")
+	)
+	(junction
+		(at 214.63 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5c635f2c-b55c-5b66-b32f-fc16fe1a81d6")
+	)
+	(junction
+		(at 271.78 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2e01fc31-aaaa-599a-9a3b-c949f082b3da")
+	)
+	(junction
 		(at 111.76 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8c261aea-9a19-515d-831e-c259db07541a")
 	)
 	(junction
+		(at 246.38 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "450092b2-dc9d-5100-b1fe-77cd46f49586")
+	)
+	(junction
 		(at 124.46 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "df7393bb-013c-59c8-a7a3-10d997c3b479")
-	)
-	(junction
-		(at 251.46 124.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3bb38fb8-0eac-5682-bfc6-0f6be61d3f1a")
 	)
 	(junction
 		(at 175.26 114.3)
@@ -13247,10 +16430,10 @@
 		(uuid "db7c55d5-46e7-55d4-9bb8-777319862080")
 	)
 	(junction
-		(at 144.78 50.8)
+		(at 250.19 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "40b7e2c1-69a7-5399-97c1-02cbf6e58193")
+		(uuid "66519278-3b24-5e6a-8418-2fbc6838e3f3")
 	)
 	(junction
 		(at 162.56 50.8)
@@ -13259,22 +16442,10 @@
 		(uuid "19cbd550-daa4-5847-a292-d77aee58b194")
 	)
 	(junction
-		(at 162.56 114.3)
+		(at 218.44 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8b1588f3-294e-5f4b-b0b8-0a616b7913e6")
-	)
-	(junction
-		(at 27.94 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b91ed777-568b-5bd5-84a9-82d8b8913a84")
-	)
-	(junction
-		(at 207.01 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "025f83ac-a882-5796-8114-ad2f91f30702")
+		(uuid "929594b8-ecc1-56a2-a003-17e0de5213a2")
 	)
 	(junction
 		(at 104.14 88.9)
@@ -13283,40 +16454,22 @@
 		(uuid "0440ee4b-65ec-5f34-bb7e-d4c5ab5026c3")
 	)
 	(junction
-		(at 241.3 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "073540d8-f602-5231-b081-8fc69a593c02")
-	)
-	(junction
-		(at 177.8 114.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "aee747e8-7561-56e8-945c-2d55cdebc862")
-	)
-	(junction
 		(at 33.02 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f467c25b-8cd7-5482-bd20-d3b3dd49c010")
 	)
 	(junction
-		(at 114.3 50.8)
+		(at 220.98 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "68663e93-e98c-503b-9c27-edff763ac0b8")
+		(uuid "f32f2183-0128-586b-aa88-c5130a790c28")
 	)
 	(junction
 		(at 165.1 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7fee0f8c-6a5c-5254-8d10-f237dc811cd4")
-	)
-	(junction
-		(at 165.1 114.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f66beb01-43ae-5596-8bd6-10e7a05638ea")
 	)
 	(sheet_instances
 		(path "/"

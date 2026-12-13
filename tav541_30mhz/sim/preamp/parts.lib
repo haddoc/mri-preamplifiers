@@ -1,0 +1,37 @@
+* Passive and diode models for the preamp simulation. Pin order = package pins.
+.include tav1_541nm.lib
+* Transistor with 0.3 nH from the source pads to ground (vias)
+.SUBCKT Q_MOUNTED 1 2 3 4 params: LGND=0.3n
+X1 a 2 a 4 TAV1_541NM
+L1 a 1 {LGND}
+R3 3 1 1m
+.ENDS
+* Coilcraft 132-xxSM air core: series R from Q at 30 MHz (Doc 185-2 curve: Q = 93), SRF from Doc 185-1
+.SUBCKT L_AIR 1 2 params: L=246n Q=93 SRF=685Meg
+L1 1 a {L}
+R1 a 2 {6.2831853*30e6*L/Q}
+C1 1 2 {1/((6.2831853*SRF)*(6.2831853*SRF)*L)}
+.ENDS
+* Coilcraft 1008CS choke: DC resistance and SRF only
+.SUBCKT L_CHOKE 1 2 params: L=3.3u RDC=3.4 SRF=110Meg
+L1 1 a {L}
+R1 a 2 {RDC}
+C1 1 2 {1/((6.2831853*SRF)*(6.2831853*SRF)*L)}
+.ENDS
+* MLCC in the RF path: assumed 0.1 ohm ESR
+.SUBCKT C_RF 1 2 params: C=1n ESR=0.1
+C1 1 a {C}
+R1 a 2 {ESR}
+.ENDS
+* 220 nF 0805 X7R bypass: assumed 0.8 nH including the via, 0.03 ohm
+.SUBCKT C_BYP 1 2 params: C=220n ESL=0.8n ESR=0.03
+C1 1 a {C}
+L1 a b {ESL}
+R1 b 2 {ESR}
+.ENDS
+* BAS70-04, SOT-23: 1 anode, 2 cathode, 3 common. Generic BAS70 values (2 pF max, about 20 ohm), not a vendor model
+.SUBCKT BAS70_04 1 2 3
+D1 1 3 BAS70
+D2 3 2 BAS70
+.MODEL BAS70 D(IS=3.2n N=1.02 RS=20 CJO=1.9p VJ=0.4 M=0.35 TT=10p)
+.ENDS

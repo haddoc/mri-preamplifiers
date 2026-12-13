@@ -2,7 +2,8 @@
   "permissions": {
     "allow": [
       "WebFetch(domain:www.digikey.com)",
-      "WebFetch(domain:www.ti.com)"
+      "WebFetch(domain:www.ti.com)",
+      "Bash(python3 .claude/skills/kicad-board/symlib.py list mri_preamp)"
     ]
   }
 }

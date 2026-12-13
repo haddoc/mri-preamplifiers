@@ -5,6 +5,7 @@ This repo collects low-noise preamplifier designs for MRI receive coils. Each de
 | Design | Nucleus, field | Device | Status |
 |---|---|---|---|
 | [tl5500_13c_3t](tl5500_13c_3t/README.md) | ¹³C, 3 T (30–33 MHz) | TI TL5500 | Schematic and sourcing done; matching values not yet simulated; the TL5500 itself is not stocked |
+| [tav541_30mhz](tav541_30mhz/README.md) | 30 MHz, input impedance below 1 Ω | 2 × Mini-Circuits TAV1-541NM+ | Schematic, sourcing and simulation done; no layout; small quantities of the transistor need a quote |
 
 ## Layout of a design
 

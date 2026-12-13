@@ -1,0 +1,22 @@
+* TAV1-541NM+ (Mini-Circuits E-pHEMT, TE2769) - model FITTED FOR THIS REPO, not a vendor model.
+* DC: Statz fit to the Ids(Vds,Vgs) graph and DC table of the datasheet (REV. A, ECO-019401, pp. 2-3), read by eye.
+* RF: fitted to Mini-Circuits' TAV1-541NM+_Plus25DegC_Voltage3V.s2p (60 mA, 10 MHz - 1 GHz).
+* Noise: channel (2/3 gm) + resistor thermal noise. KF/AF is an ESTIMATE of 1/f noise, see README.md.
+* Pins as on the package: 1 source, 2 gate, 3 source, 4 drain.  Valid near 3 V, 20-70 mA, below ~1 GHz.
+.SUBCKT TAV1_541NM 1 2 3 4
+LG 2 g1 0.8n
+RG g1 g 0.5
+LD 4 d 0.8n
+RS1 1 s1 1m
+RS3 3 s1 1m
+LS s1 s 0.05n
+CPG 2 s 0.9p
+CPD 4 s 0.9p
+CDS d s 1.0p
+* RF output conductance is higher than at DC (S22 of the S2P): RC branch, as in the ATF-5x143 die model
+RRF d rf 900
+CRF rf s 1u
+Z1 d g s PHEMT
+.MODEL PHEMT NMF(LEVEL=1 VTO=0.1904 BETA=0.5513 B=0.001 ALPHA=4.416 LAMBDA=0.1539 RD=1.0 RS=0.3
++ CGS=2.2p CGD=0.17p PB=0.95 IS=1e-14 KF=8.9e-13 AF=1)
+.ENDS

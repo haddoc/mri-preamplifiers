@@ -4,7 +4,7 @@ title "TL5500 preamp for ¹³C at 3 T (30–33 MHz)"
 subtitle "Signal path of kicad/tl5500_13c_3t.kicad_sch, with TI's reference designators"
 
 # input port and ESD
-term 95,200 "Coil" "JP1 pin 3" side=left
+term 95,200 "Coil" "JP1 · MCX" side=left
 wire 100,200 180,200
 dot 140,200
 diode 140,200 140,300 D1 ESD anti=1 side=left
@@ -61,9 +61,9 @@ text 1180,52 VIN color=blue
 cap 1230,200 1230,280 C8 "1 nF"
 diode 1230,280 1230,370 D2 ESD anti=1
 gnd 1230,370
-term 1280,200 RF_OUT "JP2 pin 3 · DC in" side=right
+term 1280,200 RF_OUT "JP2 MCX · DC in" side=right
 
 note "Values are a first cut for 31.5 MHz, not yet simulated or measured. C1 tunes the input match over 30–33 MHz; L5 and C5 trim the output."
 note "Not drawn: C5 10 pF across C9 and PIN diodes D4/D5 on MATCH (both DNP). D1 and D2 are TPD2E001 arrays: D1's VCC on VDD, D2's on C14 220 nF."
-note "DC (about 22 mA) comes in on the output coax through L3 as VIN, so a bench test needs a bias tee."
-note "VIN feeds VDD (+5 V) through solder jumper R7 (+5 V in) or through the optional LDO U1, TPS715A01 (+10 V in). Never both."
+note "DC (about 22 mA) comes in as VIN, on the output coax through L3 (a bench test then needs a bias tee) or on header JP3 with L3 not fitted."
+note "VIN feeds VDD (+5 V) through solder jumper R7 (+5 V in) or through the optional regulator U1, LM317L (+9 to +12 V in). Never both."

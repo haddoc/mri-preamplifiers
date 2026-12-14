@@ -6,6 +6,9 @@
 It writes a whole file. Once the sheet has been edited in KiCad, do not regenerate it into this
 folder: edit it in place (kicad-sim/schedit.py) or in KiCad. It stays as the record of how the
 sheet was drawn and as an example of schgen.py.
+
+Superseded for the board sheet: edited in place on 2026-12-14 (MCX connectors, DC header, LM317L option), so this script
+no longer matches it. Do not regenerate the board sheet.
 """
 import os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

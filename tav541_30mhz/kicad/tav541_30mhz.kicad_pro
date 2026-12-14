@@ -240,7 +240,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "1.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -658,13 +658,18 @@
       {
         "filename": "tav541_30mhz.kicad_sch",
         "name": "tav541_30mhz",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "16afe611-9173-5225-8462-69c9e71c3fb6"
       }
     ],
-    "used_designators": "",
+    "used_designators": "J1-2",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "16afe611-9173-5225-8462-69c9e71c3fb6",
+      "tav541_30mhz"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {

@@ -4,8 +4,8 @@ This repo collects low-noise preamplifier designs for MRI receive coils. Each de
 
 | Design | Nucleus, field | Device | Status |
 |---|---|---|---|
-| [tl5500_13c_3t](tl5500_13c_3t/README.md) | ¹³C, 3 T (30–33 MHz) | TI TL5500 | Schematic and sourcing done; matching values not yet simulated; the TL5500 itself is not stocked |
-| [tav541_30mhz](tav541_30mhz/README.md) | 30 MHz, input impedance below 1 Ω | 2 × Mini-Circuits TAV1-541NM+ | Schematic, sourcing and simulation done; no layout; small quantities of the transistor need a quote |
+| [tl5500_13c_3t](tl5500_13c_3t/README.md) | ¹³C, 3 T (30–33 MHz) | TI TL5500 | Schematic, sourcing and layout done; matching values not yet simulated; the TL5500 itself is not stocked |
+| [tav541_30mhz](tav541_30mhz/README.md) | 30 MHz, input impedance below 1 Ω | 2 × Mini-Circuits TAV1-541NM+ | Schematic, sourcing, simulation and layout done; small quantities of the transistor need a quote |
 
 ## Layout of a design
 
@@ -37,5 +37,7 @@ The scripts are in `.claude/skills/`: `part-lookup`, `kicad-board`, `kicad-sim` 
 python3 .claude/skills/kicad-board/check_design.py --design <design>
 python3 .claude/skills/kicad-board/bom.py --design <design> [--check]
 python3 .claude/skills/kicad-board/render_pages.py <outdir> --design <design>
+python3 .claude/skills/kicad-board/check_board.py --design <design>
+python3 .claude/skills/kicad-board/render_board.py <outdir> --design <design>
 python3 .claude/skills/kicad-board/symlib.py check mri_preamp
 ```

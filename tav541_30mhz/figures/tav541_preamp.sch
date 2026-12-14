@@ -4,7 +4,7 @@ title "TAV1-541NM+ preamp, 30 MHz"
 subtitle "Signal path and bias of kicad/tav541_30mhz.kicad_sch, same reference designators"
 
 # input
-term 95,250 "Coil" "JP1 pin 3" side=left
+term 95,250 "Coil" "J1 · MCX" side=left
 wire 100,250 190,250
 dot 145,250
 diode 145,250 145,350 D1 BAS70-04 anti=1 side=left
@@ -35,7 +35,7 @@ gnd 530,330
 res 590,250 670,250 R3 "22 Ω"
 wire 670,250 770,250
 dot 710,250
-res 710,130 710,210 "R4 ∥ R5" "50 Ω"
+res 710,130 710,210 R4 "100 Ω"
 wire 710,210 710,250
 wire 710,130 710,115
 text 710,107 VDD color=blue
@@ -71,7 +71,7 @@ res 990,430 990,530 R8 "1 kΩ"
 gnd 910,530 990,530
 res 1030,430 1110,430 R9 "6.2 kΩ"
 wire 1110,430 1110,250
-res 1160,130 1160,210 R10 "100 Ω"
+res 1160,130 1160,210 R10 "137 Ω"
 wire 1160,210 1160,250
 wire 1160,130 1160,115
 text 1160,107 VDD color=blue
@@ -84,8 +84,10 @@ dot 1350,250
 wire 1350,250 1350,226
 ind 1350,130 L2 "3.3 µH" n=3
 wire 1350,130 1350,115
-text 1350,107 VDD color=blue
-term 1400,250 RF_OUT "JP2 pin 3 · +4.75 V in" side=right
+text 1350,107 VIN color=blue
+term 1400,250 RF_OUT "J2 MCX · DC in" side=right
 
-note "Series resonance of C1–C3 with L1 makes the input impedance about the loss resistance of L1 (0.77 Ω simulated)."
-note "Not drawn: C9, C10, C11 (220 nF each, VDD to ground). Each transistor takes its gate bias from its own drain node."
+note "Series resonance of C1–C3 with L1 makes the input impedance about the loss resistance of L1 (0.76 Ω simulated)."
+note "Supply current about 36 mA: 20 mA in Q1, 16 mA in Q2. R5, in parallel with R4, is not fitted: see the README."
+note "Not drawn: C9, C10 (VDD) and C11 (VIN), 220 nF each to ground. Each transistor takes its gate bias from its own drain node."
+note "VIN comes in on the output coax through L2, or on header J3 with L2 not fitted. It feeds VDD through solder jumper R15 (+4.75 V in) or the optional regulator U1, LM317L (+8 to +12 V in). Never both."

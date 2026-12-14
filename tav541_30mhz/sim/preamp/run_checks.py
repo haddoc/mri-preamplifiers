@@ -2,7 +2,7 @@
 """Run every analysis quoted in README.md from preamp.kicad_sch (ngspice from KiCad, through kicad-sim/simulate.py).
 
     python3 tav541_30mhz/sim/preamp/run_checks.py            # all
-    python3 tav541_30mhz/sim/preamp/run_checks.py bias clamp # some: model paper match bias band stab comp clamp kick power
+    python3 tav541_30mhz/sim/preamp/run_checks.py bias clamp # some: model paper match bias band stab comp clamp kick power layout reg option
 
 The netlist comes from the schematic; variants are text substitutions on it, printed with the results.
 NF is computed from .noise with source and circuit both at 27 C. 1/f noise is included (KF in tav1_541nm.lib) unless it says kf=0.
@@ -39,8 +39,8 @@ def run(ctl, subs=(), lib=(), net=None):
 
 
 MEAS = """op
-let id1=(v(vdd)-v(/drain1))/50*1000
-let id2=(v(vdd)-v(/drain2))/100*1000
+let id1=(v(vdd)-v(/drain1))/100*1000
+let id2=(v(vdd)-v(/drain2))/137*1000
 let vds1=v(net-_q1-d_)
 let vds2=v(/drain2)
 let isup=-i(v2)*1000
@@ -132,13 +132,14 @@ def bias():
     line("Vth -80 mV (datasheet min)", lib=[(VT, "VTO=0.1104")]); line("Vth +120 mV (datasheet max)", lib=[(VT, "VTO=0.3104")])
     line("beta -30 %", lib=[("BETA=0.5513", "BETA=0.386")]); line("beta +30 %", lib=[("BETA=0.5513", "BETA=0.717")])
     line("4.5 V", [("VSUP=4.75", "VSUP=4.5")]); line("5 V", [("VSUP=4.75", "VSUP=5")])
+    line("Vth -80 mV and beta +30 %", lib=[(VT, "VTO=0.1104"), ("BETA=0.5513", "BETA=0.717")])
 
 
 PORTS = [("RS /SRC /RF_IN 50", "CP1 /SRC /RF_IN 1"), ("AC 1", "AC 1 portnum 1 z0 50"), ("RL /OUT GND 50", "VP2 /OUT GND DC 0 AC 0 portnum 2 z0 50"),
          ("CT /RF_OUT /OUT 1u", "CT /RF_OUT /OUT 1"), ("LT /RF_OUT Net-_LT-Pad2_ 100u", "LT /RF_OUT Net-_LT-Pad2_ 1")]
 
 
-def sp(lib=(), lo="1Meg", hi="1G", n=60):
+def sp(lib=(), lo="1Meg", hi="1G", n=60, subs=()):
     _, rows = run(f"""op
 sp dec {n} {lo} {hi} 0
 let de=s_1_1*s_2_2-s_1_2*s_2_1
@@ -148,7 +149,7 @@ let d21=db(s_2_1)
 let d22=db(s_2_2)
 let d12=db(s_1_2)
 wrdata OUTFILE mu1 mu2 d21 d22 d12
-""", PORTS, lib)
+""", PORTS + list(subs), lib)
     return [(r[0], r[1], r[3], r[5], r[7], r[9]) for r in rows]
 
 
@@ -208,6 +209,41 @@ def power():
         print(f"{vs:>4s} V in {tr:>4s}s: max Vds {v['d1']:.2f}/{v['d2']:.2f} V, max Vgs {v['g1']:.2f}/{v['g2']:.2f} V")
 
 
+# What the routed board adds (../../kicad/gen_layout.py), calculated, not field-solved. Strips on F.Cu over In1 (0.21 mm, FR4, tan d 0.02):
+# length x nH/mm from pcbgen.strip_inductance; copper 1.43 mohm/square at 30 MHz, times 1.5 for the ground return; copper area x 0.185 pF/mm2.
+LAYOUT = [("XC1 /RF_IN", "LP1 /RF_IN ra 0.8n\nRP1 ra /RFC 9m\nXC1 /RFC"), ("XC2 /RF_IN", "XC2 /RFC"), ("XC3 /RF_IN", "XC3 /RFC"),                # J1 to C1-C3
+          ("XL1 /GATE1 /BIAS1", "LP2 /GATE1 rb 1.3n\nRP2 rb lhot 16m\nLP3 lcold rc 0.4n\nRP3 rc /BIAS1 5m\nXL1 lhot lcold"),               # C1-C3 to L1, L1 to C4
+          ("XQ1 GND /GATE1 GND Net-_Q1-D_ Q_MOUNTED", "LP4 /GATE1 g1 0.7n\nXQ1 GND g1 GND Net-_Q1-D_ Q_MOUNTED LGND={LG}"),                  # gate and source leads
+          ("XQ2 GND Net-_Q2-G_ GND /DRAIN2 Q_MOUNTED", "XQ2 GND Net-_Q2-G_ GND /DRAIN2 Q_MOUNTED LGND={LG}"),
+          ("R11 Net-_C7-Pad2_ /DRAIN2 220", "R11 Net-_C7-Pad2_ fb 220\nLP5 fb /DRAIN2 2.5n"),                                                 # feedback return
+          ("XC9 VDD GND", "CSTR1 /RF_IN GND 3.4p\nCSTR2 /GATE1 GND 2.2p\nRP4 /GATE1 GND 121k\nCSTR3 /DRAIN1 GND 0.8p\nCSTR4 Net-_C5-Pad2_ GND 0.5p\n"
+           "CSTR5 /DRAIN2 GND 1.1p\nCSTR6 /RF_OUT GND 1.4p\nXC9 VDD GND")]
+
+
+def layout():
+    print("--- with the parasitics of the routed board")
+    line("board 0.26nH, C1 at 24 pF", [(a, b.replace("{LG}", "0.26n")) for a, b in LAYOUT] + [(CT, "CT=24p")])
+    for lg in ("0.26n", "0.2n", "0.35n"):
+        s = [(a, b.replace("{LG}", lg)) for a, b in LAYOUT]
+        line(f"board, source leads {lg}H", s); m = min(sp(subs=s), key=lambda x: min(x[1], x[2]))
+        print(f"{'':34s} min mu {min(m[1], m[2]):.5f} at {m[0] / 1e6:.1f} MHz")
+
+
+def reg():
+    print("--- regulator build: VDD from an ideal source (R15 open), DC feed of the coax on its own node")
+    cut = ("XL2 VDD /RF_OUT", "XL2 VINX /RF_OUT")
+    for v in (4.28, 4.55, 4.83):
+        line(f"VDD {v} V", [cut, ("R10 VDD", f"VREG VDD 0 DC {v}\nR10 VDD")])
+    v, _ = run('tran 50n 3m 0 50n\nmeas tran d1 max v("net-_q1-d_")', TEE + [cut, ("R10 VDD", "VREG VDD 0 EXP(0 4.83 1u 130u 1 1)\nR10 VDD"), ("VIN=1m", "VIN=0")])
+    print(f"VDD rising to 4.83 V with 0.13 ms: Q1 drain peaks at {v['d1']:.2f} V")
+
+
+def option():
+    print("--- higher-current option: R5 fitted (100 ohm), R10 100 ohm (the printed Id are scaled for the default resistors: use Isup)")
+    hi = [("R4 VDD /DRAIN1 100", "R4 VDD /DRAIN1 50"), ("R10 VDD /DRAIN2 137", "R10 VDD /DRAIN2 100")]
+    line("R5 fitted, R10 100", hi); line("same, Vth -80 mV", hi, [(VT, "VTO=0.1104")])
+
+
 if __name__ == "__main__":
-    for name in sys.argv[1:] or ("model", "paper", "match", "bias", "band", "stab", "comp", "clamp", "kick", "power"):
+    for name in sys.argv[1:] or ("model", "paper", "match", "bias", "band", "stab", "comp", "clamp", "kick", "power", "layout", "reg", "option"):
         globals()[name]()

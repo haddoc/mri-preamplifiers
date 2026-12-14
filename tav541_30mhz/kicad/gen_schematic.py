@@ -6,6 +6,10 @@
 
 Both sheets come from build(), so values and references cannot drift apart. It writes whole files: once a
 sheet has been edited in KiCad, edit it in place (kicad-sim/schedit.py) and do not regenerate it here.
+
+Superseded for the board sheet: edited in place on 2026-12-14 (MCX connectors, DC header, LM317L option), so this script
+no longer matches it. Do not regenerate the board sheet.
+The simulation sheet is still what --sim writes: it is the default build (R15 bridged, so VIN = VDD).
 """
 import os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -18,7 +22,7 @@ Y = 101.6                      # signal row
 YB = Y + 22.86                 # bias rows
 YF = Y - 17.78                 # feedback row
 YV = Y - 33.02                 # VDD end of the drain resistors
-R = {"100": "R_100R_0603", "22": "R_22R_0603", "33": "R_33R_0603", "220": "R_220R_0603", "1k": "R_1k_0603", "6.2k": "R_6k2_0603"}
+R = {"100": "R_100R_0603", "137": "R_137R_0603", "22": "R_22R_0603", "33": "R_33R_0603", "220": "R_220R_0603", "1k": "R_1k_0603", "6.2k": "R_6k2_0603"}
 
 
 def build(sim=False):
@@ -102,7 +106,9 @@ def build(sim=False):
     S.wire(q1["4"], r3["1"])
     xd = 146.05
     r4 = rv(S, LIB + R["100"], "R4", xd, YV + 7.62)
-    r5 = rv(S, LIB + R["100"], "R5", xd + 8.89, YV + 7.62)
+    r5 = rv(S, LIB + R["100"], "R5", xd + 8.89, YV + 7.62, dnp=True)
+    if sim:                                                   # KiCad's SPICE netlist keeps DNP parts
+        S.items[-1] = [l.replace("(exclude_from_sim no)", "(exclude_from_sim yes)") for l in S.items[-1]]
     for r in (r4, r5):
         S.pwr(r["1"], "VDD")
     S.wire(r4["2"], (xd, Y)); S.wire(r5["2"], (xd + 8.89, Y))
@@ -134,7 +140,7 @@ def build(sim=False):
     for p in (c6, r8):
         S.wire(p["1"], (p["1"][0], YB)); S.pwr(p["2"], "GND")
     S.wire((xg, YB), (179.07, YB), (189.23, YB), r9["1"]); S.label("BIAS2", 190.5, YB)
-    r10 = rv(S, LIB + R["100"], "R10", 218.44, YV + 7.62)
+    r10 = rv(S, LIB + R["137"], "R10", 218.44, YV + 7.62)
     S.pwr(r10["1"], "VDD"); S.wire(r10["2"], (218.44, Y))
     r12 = rh(S, LIB + R["33"], "R12", 227.33, Y)
     S.wire(q2["4"], (xo, Y), (218.44, Y), r12["1"]); S.label("DRAIN2", 210.82, Y)
@@ -168,7 +174,7 @@ def build(sim=False):
     S.wire((38.1, 46.99), (48.26, 46.99), (58.42, 46.99)); S.pwr((48.26, 46.99), "VDD")
     S.power("PWR_FLAG", 264.16, 154.94); S.wire((264.16, 154.94), (269.24, 154.94)); S.pwr((269.24, 154.94), "GND")
     if not sim:
-        S.text("C9 at R4/R5, C10 at R10, C11 at L2", 73.66, 50.8)
+        S.text("C9 at R4, C10 at R10, C11 at L2", 73.66, 50.8)
 
     # ---------------------------------------------------------------- notes
     S.text("TAV1-541NM+ two-stage preamplifier, 30 MHz, input impedance below 1 Ω" + (" (simulation)" if sim else ""), 20.32, 22.86, 1.524, bold=True)
@@ -182,9 +188,9 @@ def build(sim=False):
                "Every part has a Non-magnetic field; D1, D2, C1, JP1 and JP2 are UNVERIFIED.", 20.32, 30.48)
         S.text("INPUT:  C1 + C2 + C3 = 86-118 pF series-resonates with L1 (and the gate capacitance): about 105 pF at 30 MHz.  Trim C1 for zero reactance at RF_IN.\n"
                "L1's cold end carries the gate bias, so no gate resistor loads the input.  Lower noise, higher Zin: L1 = 307 nH with C3 = 22 pF, or 380 nH without C3.\n"
-               "BIAS:  R1/R2 and R9/R8 take the gate voltage from each drain node and stabilise the current against the threshold spread: 33 mA + 20 mA typical.\n"
+               "BIAS:  R1/R2 and R9/R8 take the gate voltage from each drain node and stabilise the current against the threshold spread: 20 mA + 16 mA typical, R5 not fitted.\n"
                "R3, R6: stability stoppers, do not omit.  LAYOUT: 0.2-0.5 nH from each source pad to ground (both pads, vias in or at the pad).\n"
-               "SUPPLY:  +4.75 V, about 53 mA, on the output coax, ramped in 10 µs or more.  At power-up Q1 sees the full supply plus overshoot, and its limit is 5 V:\ndo not hot-plug, and do not use 5 V unless the supply ramps in 100 µs or more.", 20.32, 165.1)
+               "SUPPLY:  +4.75 V, about 36 mA, on the output coax, ramped in 10 µs or more.  At power-up Q1 sees the full supply plus overshoot, and its limit is 5 V:\ndo not hot-plug, and do not use 5 V unless the supply ramps in 100 µs or more.", 20.32, 165.1)
     return S
 
 

@@ -3356,6 +3356,212 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "mri_preamp:R_137R_0603"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "137"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ims-resistors.com"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Res 137 Ohm 1% 0603 non-magnetic thick film (IMS RC3)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "IMS (International Manufacturing Services)"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part Number" "RC3-0603-1370F"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supplier" "IMS"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supplier Part Number" "IMS direct (quote)"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" "0603"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Non-magnetic" "IMS non-magnetic RC series, as listed in TI SLAS093C Table 1; availability not checked"
+				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_137R_0603_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_137R_0603_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "mri_preamp:R_33R_0603"
 			(pin_numbers
 				(hide yes)
@@ -6931,11 +7137,11 @@
 		(at 154.94 76.2 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
+		(exclude_from_sim yes)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "b0f405fd-8420-5c5e-9898-2c8a2268c8a3")
 		(property "Reference" "R5"
 			(at 157.48 74.93 0)
@@ -10055,7 +10261,7 @@
 		(uuid "792460f7-96e0-5f01-9d1b-59f2a0492798")
 	)
 	(symbol
-		(lib_id "mri_preamp:R_100R_0603")
+		(lib_id "mri_preamp:R_137R_0603")
 		(at 218.44 76.2 0)
 		(unit 1)
 		(body_style 1)
@@ -10076,7 +10282,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "137"
 			(at 220.98 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10109,7 +10315,7 @@
 				)
 			)
 		)
-		(property "Description" "Res 100 Ohm 1% 0603 non-magnetic thick film (IMS RC3)"
+		(property "Description" "Res 137 Ohm 1% 0603 non-magnetic thick film (IMS RC3)"
 			(at 218.44 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -10131,7 +10337,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "RC3-0603-1000F"
+		(property "Manufacturer Part Number" "RC3-0603-1370F"
 			(at 218.44 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -10175,7 +10381,7 @@
 				)
 			)
 		)
-		(property "Non-magnetic" "IMS non-magnetic RC series (PtAg termination); ordering code built from the series pattern, availability not checked"
+		(property "Non-magnetic" "IMS non-magnetic RC series, as listed in TI SLAS093C Table 1; availability not checked"
 			(at 218.44 76.2 0)
 			(hide yes)
 			(show_name no)

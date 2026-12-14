@@ -1,6 +1,6 @@
 ---
 name: kicad-board
-description: Work on a design's KiCad schematic and on the shared symbol library from the command line. Use when the user asks to draw, change or check a design's schematic, add a part or symbol to lib/mri_preamp.kicad_sym, regenerate or update a design's BOM.csv, or look at a schematic page; and after any edit to a .kicad_sch, whoever made it.
+description: Work on a design's KiCad schematic and on the shared symbol library from the command line. Use when the user asks to draw, change or check a design's schematic, add a part or symbol to lib/mri_preamp.kicad_sym, regenerate or update a design's BOM.csv, or look at a schematic page, or lay out, check or render a board; and after any edit to a .kicad_sch or .kicad_pcb, whoever made it.
 ---
 
 # Design schematic: draw, check, BOM
@@ -17,6 +17,9 @@ Each design is `<repo>/<design>/` with its KiCad project in `kicad/` (see the re
 | `netlist.py --design D [ref …]` | Prints every net. As a library: `board_netlist(sch)` |
 | `schgen.py` (library) | Writes a new sheet from a Python description. Example: `tl5500_13c_3t/kicad/gen_schematic.py` |
 | `symlib.py check / list [nick]`, and as a library | Adds parts to `lib/<nick>.kicad_sym` with the sourcing fields, including `Non-magnetic` |
+| `pcbgen.py` (library) | Writes a 4-layer board from a Python description: placement, tracks, planes, stitching. Run with KiCad's own Python (path in the file). Examples: `<design>/kicad/gen_layout.py` |
+| `check_board.py --design D [--pcb copy]` | DRC (errors and warnings both fail), unconnected items, board against schematic |
+| `render_board.py <outdir> --design D [--pcb copy] [--figures]` | Every copper layer, the assembly drawing and the 3D view as PNGs; `--figures` updates the two in the README |
 | `design.py` | Locates a design's paths; `kicad-cli` and Inkscape paths |
 
 One-off scripts, copies of projects and PNGs go in the scratchpad.
@@ -50,6 +53,12 @@ python3 .claude/skills/kicad-board/render_pages.py <scratch>/pages --design D
 - **A library edit does not reach a schematic.** Each sheet embeds its own copy of the symbol and of every field. Regenerate the sheet (if no one has edited it in KiCad) or use Update Symbols from Library in KiCad.
 - Text on rotated two-pin parts: `schgen` handles it. Check anything else in the render, and hide long values (`show_value=False`) with a note on the sheet instead.
 - `schedit.py` cannot move a label: edit its `(at x y angle)` as text.
+
+## Boards
+
+- `gen_layout.py` overwrites the board: re-run it only while nobody has edited the board in KiCad.
+- After any change, run `check_board.py` and look at every copper layer. DRC does not see a plane cut in two, a capacitor without its own ground via, or a ground pour that shorts a controlled source lead.
+- Decoupling vias pierce the planes on In2: check that a row of them does not cut VIN or VDD.
 
 ## Adding a part to the library
 

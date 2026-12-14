@@ -2,7 +2,7 @@
 * DC: Statz fit to the Ids(Vds,Vgs) graph and DC table of the datasheet (REV. A, ECO-019401, pp. 2-3), read by eye.
 * RF: fitted to Mini-Circuits' TAV1-541NM+_Plus25DegC_Voltage3V.s2p (60 mA, 10 MHz - 1 GHz).
 * Noise: channel (2/3 gm) + resistor thermal noise. KF/AF is an ESTIMATE of 1/f noise, see README.md.
-* Pins as on the package: 1 source, 2 gate, 3 source, 4 drain.  Valid near 3 V, 20-70 mA, below ~1 GHz.
+* Pins as on the package: 1 source, 2 gate, 3 source, 4 drain.  DC follows the datasheet curves at 3 V from about 9 to 110 mA; RF is fitted at 60 mA only, below ~1 GHz.
 .SUBCKT TAV1_541NM 1 2 3 4
 LG 2 g1 0.8n
 RG g1 g 0.5
